@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sign in · NLP Voice Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;800&family=Cairo:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#03060c;--panel:#08111f;--ink:#e8f1ff;--mute:#8aa3c4;--b:#6fc3ff;--b2:#1f4e8c;--line:#14243b;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{background:radial-gradient(60% 50% at 15% 10%,#0d2a52 0,transparent 70%),radial-gradient(50% 45% at 90% 90%,#1b1650 0,transparent 70%),var(--bg);color:var(--ink);font:300 1rem/1.7 "Manrope",system-ui,sans-serif;display:grid;place-items:center;padding:20px}
+[dir=rtl] body,[dir=rtl] input,[dir=rtl] button{font-family:"Cairo","Manrope",sans-serif}
+button,input{font:inherit}
+.top{position:fixed;top:16px;inset-inline-end:16px}
+.lang{background:rgba(255,255,255,.06);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:6px 16px;cursor:pointer}
+.card{width:100%;max-width:400px;background:rgba(8,17,31,.72);border:1px solid var(--line);border-radius:22px;padding:30px 26px;backdrop-filter:blur(14px);box-shadow:0 20px 60px rgba(0,0,0,.45)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.05rem;margin-bottom:6px}
+.logo i{width:12px;height:12px;border-radius:4px;background:var(--b);box-shadow:0 0 12px var(--b)}
+h1{margin:10px 0 4px;font-size:1.7rem;font-weight:800}
+p.sub{margin:0 0 18px;color:var(--mute);font-size:.92rem}
+.tabs{display:flex;gap:6px;background:rgba(255,255,255,.05);border-radius:12px;padding:4px;margin-bottom:16px}
+.tabs button{flex:1;border:0;background:none;color:var(--mute);padding:8px;border-radius:9px;cursor:pointer}
+.tabs button.on{background:var(--b2);color:#fff}
+label{display:block;font-size:.85rem;color:var(--mute);margin:12px 0 4px}
+input{width:100%;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:12px;color:var(--ink);padding:12px 14px;outline:none}
+input:focus{border-color:var(--b);box-shadow:0 0 0 3px rgba(111,195,255,.2)}
+.go{width:100%;margin-top:20px;border:0;border-radius:12px;background:var(--b);color:#03101f;font-weight:800;padding:13px;cursor:pointer}
+.go:hover{filter:brightness(1.08)}
+#err{min-height:1.4em;margin-top:12px;color:#ff8fa3;font-size:.9rem}
+.note{margin-top:14px;color:var(--mute);font-size:.78rem}
+</style></head><body>
+<div class="top"><button class="lang" id="lang">العربية</button></div>
+<form class="card" id="f" autocomplete="on">
+ <div class="logo"><i></i>NLP Voice Assistant</div>
+ <h1 id="h"></h1><p class="sub" id="s"></p>
+ <div class="tabs"><button type="button" id="tin" class="on"></button><button type="button" id="tup"></button></div>
+ <label id="le" for="em"></label><input id="em" type="email" required autocomplete="username">
+ <label id="lp" for="pw"></label><input id="pw" type="password" required minlength="6" autocomplete="current-password">
+ <button class="go" id="b" type="submit"></button>
+ <div id="err" role="alert"></div><div class="note" id="n"></div>
+</form>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script><script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script><script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script><script src="firebase-config.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const T={en:{h:"Welcome back",s:"Sign in to talk with the NLP voice assistant.",tin:"Sign in",tup:"Create account",le:"Email",lp:"Password",bin:"Sign in",bup:"Create account",n:"Secure sign-in powered by Firebase.",lg:"العربية",e1:"Wrong email or password.",e2:"This email already has an account. Please sign in.",e3:"Password must be at least 6 characters.",e5:"New accounts are closed. Ask the owner for access.",e6:"Firebase is not configured yet."},
+ar:{h:"أهلًا بيك",s:"سجّل دخولك عشان تتكلم مع المساعد الصوتي للـ NLP.",tin:"تسجيل الدخول",tup:"إنشاء حساب",le:"الإيميل",lp:"كلمة السر",bin:"دخول",bup:"إنشاء الحساب",n:"تسجيل دخول آمن عن طريق Firebase.",lg:"English",e1:"الإيميل أو كلمة السر غلط.",e2:"الإيميل ده ليه حساب بالفعل. سجّل دخولك.",e3:"كلمة السر لازم تكون 6 حروف على الأقل.",e5:"إنشاء الحسابات الجديدة مقفول. اطلب الصلاحية من صاحب الموقع.",e6:"Firebase لسه متظبطش."}};
+let L="en",mode="in";
+function render(){const t=T[L];document.documentElement.lang=L;document.documentElement.dir=L=="ar"?"rtl":"ltr";
+ ["h","s","tin","tup","le","lp","n"].forEach(k=>$(k).textContent=t[k]);$("b").textContent=mode=="in"?t.bin:t.bup;$("lang").textContent=t.lg;
+ $("tin").className=mode=="in"?"on":"";$("tup").className=mode=="up"?"on":"";$("pw").autocomplete=mode=="in"?"current-password":"new-password";$("err").textContent=""}
+$("lang").onclick=()=>{L=L=="en"?"ar":"en";render()};
+$("tin").onclick=()=>{mode="in";render()};$("tup").onclick=()=>{mode="up";render()};
+const ok=FIREBASE_CONFIG.apiKey!=="PASTE";let auth;
+if(ok){firebase.initializeApp(FIREBASE_CONFIG);auth=firebase.auth();auth.onAuthStateChanged(u=>{if(u)location.replace("app.html")})}
+$("f").onsubmit=async e=>{e.preventDefault();const t=T[L],em=$("em").value.trim(),pw=$("pw").value;$("err").textContent="";
+ if(!ok){$("err").textContent=t.e6;return}
+ $("b").disabled=true;
+ try{mode=="up"?await auth.createUserWithEmailAndPassword(em,pw):await auth.signInWithEmailAndPassword(em,pw)}
+ catch(x){const c=x.code||"";$("err").textContent=c.includes("already")?t.e2:c.includes("weak")?t.e3:/wrong|invalid|not-found/.test(c)?t.e1:/not-allowed|restricted/.test(c)?t.e5:x.message}
+ $("b").disabled=false};
+render();
+</script></body></html>
