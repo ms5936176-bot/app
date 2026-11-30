@@ -1,0 +1,4286 @@
+[
+ {
+  "question": "What is NLP?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "NLP is the field of artificial intelligence that focuses on human language interaction."
+ },
+ {
+  "question": "What does NLP stand for?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Natural Language Processing."
+ },
+ {
+  "question": "What is a natural language?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Natural languages are languages that occur naturally in a human community through use, repetition, and change without conscious planning."
+ },
+ {
+  "question": "How are natural languages different from programming languages?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Natural languages differ from programming languages due to their human-created nature and ability to convey nuanced meaning."
+ },
+ {
+  "question": "Roughly how many languages are spoken in the world today?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Approximately six thousand."
+ },
+ {
+  "question": "What is the ultimate objective of NLP?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "To understand and make sense of human languages for valuable applications."
+ },
+ {
+  "question": "What are the two major components of NLP?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "The two major components are data and models."
+ },
+ {
+  "question": "What is Natural Language Understanding?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Natural Language Understanding is the ability to comprehend the meaning of human language."
+ },
+ {
+  "question": "What is Natural Language Generation?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Natural Language Generation creates text from structured data."
+ },
+ {
+  "question": "In simple terms, what does NLP consist of?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "NLP is about teaching computers to understand and use human language."
+ },
+ {
+  "question": "What is the difference between structured and unstructured data?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Structured data is organized and easily searchable, while unstructured data is not."
+ },
+ {
+  "question": "Which grows faster, structured or unstructured data?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Structured data grows faster."
+ },
+ {
+  "question": "How big did unstructured data get by 2020?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Unstructured data grew significantly by 2020."
+ },
+ {
+  "question": "What are the steps of a typical interaction between a human and a machine using NLP?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "A typical interaction involves the human providing input, the machine processing it, and the machine providing a response."
+ },
+ {
+  "question": "Why is NLP so important?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "NLP is important because it allows us to understand and extract valuable insights from text data, driving significant advancements across various industries."
+ },
+ {
+  "question": "What did Gartner predict about chatbots in 2024?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Gartner predicts chatbots will account for 85% of customer interactions in 2024."
+ },
+ {
+  "question": "How does NLP help companies?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "NLP helps companies by analyzing data faster and making better decisions."
+ },
+ {
+  "question": "Give examples of successful NLP implementations.",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Some successful NLP implementations include sentiment analysis for customer reviews, chatbots for customer service, and machine translation for global communication."
+ },
+ {
+  "question": "What are the main applications of NLP?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "NLP helps drive better decision-making and identify trending topics."
+ },
+ {
+  "question": "How does NLP help chatbots?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "NLP helps chatbots understand and respond to user queries more effectively."
+ },
+ {
+  "question": "How is NLP used in e-commerce?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "NLP is used to personalize customer experiences and improve sales through data analysis."
+ },
+ {
+  "question": "What is sentiment analysis?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Sentiment analysis is the process of determining the emotional tone of text."
+ },
+ {
+  "question": "What is another name for sentiment analysis?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Sentiment analysis is another name for analyzing texts emotional tone."
+ },
+ {
+  "question": "What emotions can NLP algorithms identify?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "NLP algorithms can identify emotions like happy, annoyed, angry, and sad."
+ },
+ {
+  "question": "How does NLP help in hiring and recruitment?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "NLP helps in hiring and recruitment by streamlining candidate searches and creating more objective job descriptions."
+ },
+ {
+  "question": "What is Textio?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Textio is a technique for analyzing and understanding text data."
+ },
+ {
+  "question": "Why is NLP so difficult?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Human languages inherent complexity makes it challenging for computers to understand."
+ },
+ {
+  "question": "What is syntax analysis in NLP?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Syntax analysis in NLP is the process of examining the structure of a sentence to determine its grammatical rules."
+ },
+ {
+  "question": "What is semantic analysis in NLP?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Semantic analysis examines the meaning of words and sentences."
+ },
+ {
+  "question": "What is named entity recognition?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Named entity recognition identifies and categorizes specific parts of text, like people, organizations, and locations."
+ },
+ {
+  "question": "What is word sense disambiguation?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Word sense disambiguation involves assigning different meanings to a word based on its context."
+ },
+ {
+  "question": "What percentage of data is text data?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "About 75 percent."
+ },
+ {
+  "question": "How often does data volume double?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Data volume doubles every two years."
+ },
+ {
+  "question": "NLP is a sub-branch of which field?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Natural Language Processing."
+ },
+ {
+  "question": "What is lemmatization?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Lemmatization reduces words to their base or dictionary form, ensuring the resulting lemma is a valid word."
+ },
+ {
+  "question": "What is morphological segmentation?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Morphological segmentation divides words into their constituent morphemes."
+ },
+ {
+  "question": "What is part-of-speech tagging?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Part-of-speech tagging identifies the grammatical role of each word in a sentence."
+ },
+ {
+  "question": "What is parsing?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Parsing is a technique that reduces words to their base form."
+ },
+ {
+  "question": "What is sentence breaking?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "NLP is a part of AI."
+ },
+ {
+  "question": "What is word segmentation?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Breaking a word into its constituent parts."
+ },
+ {
+  "question": "Which Python libraries are used for NLP?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "A variety of Python libraries are used for NLP."
+ },
+ {
+  "question": "What is NLTK?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "NLTK is a Python library for language processing tasks."
+ },
+ {
+  "question": "When and where was NLTK created?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "NLTK was created in 1993 at the University of Pennsylvania."
+ },
+ {
+  "question": "How many corpora does NLTK give access to?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "NLTK provides access to 10 corpora."
+ },
+ {
+  "question": "How do you install NLTK?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "pip install nltk"
+ },
+ {
+  "question": "What does dir(nltk) do?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Dir(nltk) manages the nltk library."
+ },
+ {
+  "question": "What is spaCy?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "spaCy is a Python library for advanced text analysis."
+ },
+ {
+  "question": "What is Gensim used for?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Gensim is used for topic modeling and document similarity analysis."
+ },
+ {
+  "question": "What is MALLET?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "MALLET is a tool for analyzing and understanding the emotional tone of text."
+ },
+ {
+  "question": "What is Google Colab?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Google Colab is a free cloud-based platform for machine learning and data science."
+ },
+ {
+  "question": "Why is Google Colab useful for machine learning?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Google Colab provides a convenient environment for running machine learning models and experiments."
+ },
+ {
+  "question": "What should you know before starting this NLP course?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Understanding the specific task and the required resources is crucial before beginning."
+ },
+ {
+  "question": "What is spam filtering?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Spam filtering is classifying emails as spam or not spam."
+ },
+ {
+  "question": "What is ham?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Ham is a type of meat, typically made from sheep, goats, or beef."
+ },
+ {
+  "question": "What are the steps of the data science life cycle?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "The data science life cycle typically involves data collection, cleaning, analysis, visualization, and interpretation."
+ },
+ {
+  "question": "What is the difference between private data and public data?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Public data is freely available for anyone to use, while private data is restricted and requires permission."
+ },
+ {
+  "question": "What is open data?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Open data is data that is freely available for anyone to use and share."
+ },
+ {
+  "question": "Give examples of private data.",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Telecom data, retail data, and banking and medical data."
+ },
+ {
+  "question": "Where can you find datasets for your projects?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "You can find datasets through online repositories and data providers."
+ },
+ {
+  "question": "What is the SMS Spam Collection dataset?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Its a set of labeled SMS messages collected for mobile phone spam research."
+ },
+ {
+  "question": "How many messages are in the SMS Spam Collection?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "There are 5574 messages in the SMS Spam Collection."
+ },
+ {
+  "question": "When was the SMS Spam Collection donated?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "The SMS spam collection was donated in 2012."
+ },
+ {
+  "question": "What are the steps of text preprocessing?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Text preprocessing involves steps to improve text analysis and model accuracy."
+ },
+ {
+  "question": "Why do we clean text data?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "To improve the models understanding of the text."
+ },
+ {
+  "question": "What is tokenization?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Tokenization is the process of breaking text into smaller units."
+ },
+ {
+  "question": "What is a token?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "A unit of text."
+ },
+ {
+  "question": "How can you perform tokenization in Python?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "I can use libraries like NLTK or spaCy to tokenize text into individual words or characters."
+ },
+ {
+  "question": "What is the final goal of tokenization?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "To break text into smaller, meaningful units."
+ },
+ {
+  "question": "What are stop words?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Stop words are common words that search engines ignore during indexing and search."
+ },
+ {
+  "question": "Give examples of stop words.",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "The, a, an, and other common words."
+ },
+ {
+  "question": "How many languages does NLTK support for stop words?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "NLTK supports more than 16 languages."
+ },
+ {
+  "question": "Why can removing stop words hurt sentiment analysis?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Removing stop words can negatively impact sentiment analysis because it can distort the meaning of words."
+ },
+ {
+  "question": "What is stemming?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Stemming reduces words to their base form."
+ },
+ {
+  "question": "Why do we use stemming?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "To simplify words and reduce variations."
+ },
+ {
+  "question": "Is stemming a rule-based approach?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "No, stemming is a rule-based approach."
+ },
+ {
+  "question": "Does stemming always return a real word?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "No, stemming may not always return a real word."
+ },
+ {
+  "question": "What is over-stemming?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Over-stemming happens when two words are stemmed from the same root of different stems."
+ },
+ {
+  "question": "What is under-stemming?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Under-stemming occurs when two words are stemmed from the same root of not a different stems."
+ },
+ {
+  "question": "What are the types of stemmers?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Stemmers are algorithms that reduce words to their root form."
+ },
+ {
+  "question": "What is the Porter Stemmer?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Porter Stemmer is a simple and fast stemming algorithm."
+ },
+ {
+  "question": "What is the Lancaster Stemmer?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Lancaster Stemmer is a simple stemming algorithm."
+ },
+ {
+  "question": "What is lemmatizing?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Lemmatizing reduces words to their base or dictionary form, ensuring the resulting lemma reflects the words actual meaning."
+ },
+ {
+  "question": "What is the WordNet lemmatizer?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "WordNet is a lexical database that provides morphological information about words, including their lemmatization."
+ },
+ {
+  "question": "What is WordNet?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "WordNet is a lexical database that organizes words into sets of synonyms and related words."
+ },
+ {
+  "question": "What is the difference between stemming and lemmatization?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Lemmatization is more accurate and context-aware than stemming, using dictionaries and morphological analysis."
+ },
+ {
+  "question": "Which is faster, stemming or lemmatization?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Lemmatization is generally faster."
+ },
+ {
+  "question": "Which is more accurate, stemming or lemmatization?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Lemmatization is generally more accurate."
+ },
+ {
+  "question": "Does a lemmatizer always return a dictionary word?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Yes, a lemmatizer always returns a dictionary word."
+ },
+ {
+  "question": "What is vectorizing?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Vectorizing is the process of converting text into numerical representations."
+ },
+ {
+  "question": "What is a feature vector?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "A feature vector is a numerical representation of text data."
+ },
+ {
+  "question": "What topics are covered in Unit 1?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "The first unit covers fundamental concepts and techniques for working with text data."
+ },
+ {
+  "question": "What is NLP according to Unit 1?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "NLP is the set of rules that define sentence structure in natural language."
+ },
+ {
+  "question": "What fields does NLP combine?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "NLP combines text data and various annotations."
+ },
+ {
+  "question": "Why is human language hard for computers?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Human languages complexity makes it difficult for computers to fully understand."
+ },
+ {
+  "question": "What are the levels of language analysis in NLP?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "NLP analyzes language at different levels, from sounds to complete discourse."
+ },
+ {
+  "question": "What is lexical analysis?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Lexical analysis examines individual words and their relationships to understand their meaning."
+ },
+ {
+  "question": "What is syntactic analysis?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Syntactic analysis examines the sentences grammatical structure."
+ },
+ {
+  "question": "What is discourse analysis?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Discourse analysis examines how language is used in context to understand meaning and relationships."
+ },
+ {
+  "question": "What is pragmatic analysis?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Pragmatic analysis focuses on understanding the meaning of a phrase within its context."
+ },
+ {
+  "question": "Which techniques became prominent in statistical NLP?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Statistical NLP techniques focused on generating confidence scores and probabilistic models."
+ },
+ {
+  "question": "What did the deep learning revolution bring to NLP?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "It brought unprecedented capabilities in understanding and generating human-like text."
+ },
+ {
+  "question": "Which models showed unprecedented abilities in generating text?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Models demonstrated remarkable capabilities in text generation."
+ },
+ {
+  "question": "What are word embeddings?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Word embeddings are numerical representations of words that capture their meaning and relationships to other words."
+ },
+ {
+  "question": "What challenges does NLP face today?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "NLP faces challenges in understanding and generating human language effectively."
+ },
+ {
+  "question": "What factors affect the development time of an NLP project?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Several factors influence development time, including task complexity and available resources."
+ },
+ {
+  "question": "What are the text normalization tasks?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "To ensure consistent and accurate processing of text."
+ },
+ {
+  "question": "Why is it important to reduce bias in NLP algorithms?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Reducing bias is crucial for ensuring fairness, equity, and inclusivity in NLP applications."
+ },
+ {
+  "question": "What is language identification?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Language identification is the process of determining the language of a text."
+ },
+ {
+  "question": "How can probabilistic models reduce uncertainty in NLP?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Probabilistic models quantify uncertainty to improve prediction accuracy."
+ },
+ {
+  "question": "What are confidence scores?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Confidence scores are measures of how certain a model is about its output."
+ },
+ {
+  "question": "What is the phonetic level in NLP?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "The phonetic level analyzes sounds and speech."
+ },
+ {
+  "question": "What is the morphological level?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Morphological level."
+ },
+ {
+  "question": "What is a morpheme?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "A morpheme is the smallest meaningful unit of a word."
+ },
+ {
+  "question": "What is the lexical level and what is polysemy?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Lexical level focuses on individual words, while polysemy refers to a word having multiple meanings."
+ },
+ {
+  "question": "What is the syntactic level?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Syntactic level focuses on sentence structure and grammar rules."
+ },
+ {
+  "question": "What is the pragmatic level? Give an example.",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "The pragmatic level focuses on interpreting meaning based on situation and intent, considering speakers intention rather than literal meaning."
+ },
+ {
+  "question": "What is the discourse level? Give an example.",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "The discourse level focuses on the conversation itself, considering the flow and interaction of words and sentences."
+ },
+ {
+  "question": "What are the applications of language levels in NLP?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Language levels are used to analyze and understand different aspects of language, from basic sounds to complete discourse."
+ },
+ {
+  "question": "What is grammar in NLP?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Grammar is the set of rules that define sentence structure in natural language."
+ },
+ {
+  "question": "Who proposed transformational grammar?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Noam Chomsky proposed transformational grammar."
+ },
+ {
+  "question": "What are deep structure and surface structure?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Deep structure and surface structure are different forms of a sentences structure."
+ },
+ {
+  "question": "What are the two components of transformational grammar?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "The two components of transformational grammar are the deep structure and surface structure."
+ },
+ {
+  "question": "What does S arrow NP plus VP mean?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "S-NP plus VP represents a sentence where a noun phrase (S) is linked to a verb phrase (VP)."
+ },
+ {
+  "question": "What is Government and Binding grammar?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Government and Binding grammar is a linguistic theory that describes sentence structure through general principles rather than specific rules."
+ },
+ {
+  "question": "What is binding in GB grammar?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Binding refers to the grammatical relationship between a subject and its verb, indicating who or what is performing the action."
+ },
+ {
+  "question": "What is government in GB grammar?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Government determines the grammatical role of a word within a sentence."
+ },
+ {
+  "question": "What is Generalized Phrase Structure Grammar?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Generalized Phrase Structure Grammar is a system that transforms basic sentence patterns into different types of sentences through rules."
+ },
+ {
+  "question": "What is dependency grammar?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Dependency grammar is a grammatical theory that represents sentence structure based on dependency relations between words."
+ },
+ {
+  "question": "In the sentence The boy reads a book, what is the root?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "head"
+ },
+ {
+  "question": "What is Paninian grammar?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Paninian Grammar is an ancient Indian grammatical framework focused on word relationships."
+ },
+ {
+  "question": "What is the Karaka system?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "The Karaka system defines the semantic roles of nouns in a sentence, helping identify meaning even with word order changes."
+ },
+ {
+  "question": "What is Tree Adjoining Grammar?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Tree Adjoining Grammar is a technique for handling long-distance dependencies in sentences."
+ },
+ {
+  "question": "What are the main operations in TAG?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Substitution and adjunction combine trees to form complex sentences."
+ },
+ {
+  "question": "What is Context Free Grammar?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Context-Free Grammar is a rule-based approach to sentence structure modeling."
+ },
+ {
+  "question": "What are the four components of a CFG?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "The four components of a CFG are non-terminals, terminals, production rules, and a start symbol."
+ },
+ {
+  "question": "What is Probabilistic Context Free Grammar?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Probabilistic Context Free Grammar is an extension of Context-Free Grammar that uses probability to define grammatical rules."
+ },
+ {
+  "question": "What do the probabilities of rules with the same left-hand side sum to?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "The probabilities of rules with the same left-hand side sum to 1.0."
+ },
+ {
+  "question": "How does a PCFG choose the correct parse?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "A PCFG selects the correct parse by applying production rules based on the start symbol and the input sentence.*"
+ },
+ {
+  "question": "Why is grammar important in NLP?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Grammar helps NLP systems understand and interpret language by providing a structured framework for generating correct interpretations."
+ },
+ {
+  "question": "What is a regular expression?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "A regular expression is a pattern used to search and manipulate text."
+ },
+ {
+  "question": "How are regular expressions used in NLP?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Regular expressions are used to identify and handle specific text patterns during text preprocessing."
+ },
+ {
+  "question": "What is a finite state automaton?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "A finite state automaton is a machine that processes input symbols one at a time using a finite number of states."
+ },
+ {
+  "question": "What is a deterministic finite automaton?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "A deterministic finite automaton is a machine that processes input symbols one at a time based on defined rules."
+ },
+ {
+  "question": "What is the 5-tuple of a DFA?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "A DFA is a tuple consisting of a finite set of states, an input alphabet, a transition function, a starting state, and a set of possible next states."
+ },
+ {
+  "question": "What are the characteristics of a DFA?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "A DFA is a finite state machine with a unique next state for every possible state and input symbol."
+ },
+ {
+  "question": "How does a DFA work?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "A DFA works by transitioning between states based on input symbols, ensuring each state has exactly one possible next state."
+ },
+ {
+  "question": "What is a non-deterministic finite automaton?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "A non-deterministic finite automaton is a machine that can have multiple possible paths for each input symbol."
+ },
+ {
+  "question": "What are epsilon transitions?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Epsilon transitions are transitions that dont consume any input, allowing the NFA to move to multiple next states.**"
+ },
+ {
+  "question": "When does an NFA accept a string?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "An NFA accepts a string if it can reach a state accepting the string through  transitions."
+ },
+ {
+  "question": "What is the difference between DFA and NFA?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "DFA uses a finite set of states and transitions, while an NFA can move between multiple states and change states without consuming any input using  transitions, making it more flexible.*"
+ },
+ {
+  "question": "What are the types of tokenization?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Direct English answer: There are several types, including word tokenization, subword tokenization, and character tokenization."
+ },
+ {
+  "question": "What is word tokenization?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Word tokenization is the process of breaking text into individual words."
+ },
+ {
+  "question": "What are the challenges in word tokenization?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Word tokenization faces challenges like handling rare words and variations in spelling."
+ },
+ {
+  "question": "What is sentence tokenization?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Sentence tokenization is the process of breaking a text into smaller units like words or phrases."
+ },
+ {
+  "question": "What are the challenges in sentence tokenization?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Challenges include handling rare words, grammatical variations, and context-dependent meanings."
+ },
+ {
+  "question": "What is character tokenization?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Character tokenization is the process of breaking text into individual characters."
+ },
+ {
+  "question": "What are the advantages of character tokenization?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Character tokenization offers advantages like avoiding language-specific rules, handling unknown words naturally, supporting morphologically rich languages, and enabling fine-grained text analysis."
+ },
+ {
+  "question": "What is sub-word tokenization?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Sub-word tokenization divides words into smaller, meaningful units."
+ },
+ {
+  "question": "How does sub-word tokenization handle unknown words?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Sub-word tokenization breaks down words into smaller units, allowing it to handle words it hasnt seen before."
+ },
+ {
+  "question": "What is n-gram tokenization?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "N-gram tokenization divides text into sequences of n items, like words or characters."
+ },
+ {
+  "question": "What are unigrams, bigrams and trigrams?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Unigrams are individual words, bigrams are pairs of words, and trigrams are groups of three words."
+ },
+ {
+  "question": "What are the challenges of n-gram tokenization?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "N-gram tokenization can be challenging due to the potential for data sparsity and the difficulty in accurately predicting the next item in a sequence."
+ },
+ {
+  "question": "What is text segmentation?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Text segmentation is the process of dividing text into meaningful units."
+ },
+ {
+  "question": "What are the levels of text segmentation?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "The levels of text segmentation are raw text, paragraph segmentation, sentence segmentation."
+ },
+ {
+  "question": "What is paragraph segmentation?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Paragraph segmentation is the process of dividing a continuous text into coherent paragraphs."
+ },
+ {
+  "question": "What is sentence segmentation?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Sentence segmentation is the process of dividing a text into individual sentences."
+ },
+ {
+  "question": "What is word segmentation and why is it needed for Chinese?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Word segmentation is the process of dividing text into individual words, and its needed for Chinese because spaces are often absent or unreliable."
+ },
+ {
+  "question": "What is sub-word segmentation?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Sub-word segmentation divides text into smaller units."
+ },
+ {
+  "question": "What is character segmentation?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Character segmentation is the process of breaking down text into individual characters."
+ },
+ {
+  "question": "What is sentence splitting?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "NLP is a part of AI."
+ },
+ {
+  "question": "Why is sentence splitting difficult?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Sentence splitting is difficult because of various challenges like abbreviations, decimals, initials, and URLs."
+ },
+ {
+  "question": "Which NLTK function splits sentences?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "The NLTK split function."
+ },
+ {
+  "question": "What is morphological parsing?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Morphological parsing analyzes words by examining their internal structure, like prefixes and suffixes, to understand their meaning."
+ },
+ {
+  "question": "What is the morphological parsing of teachers?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Stemming is a text normalization technique in Natural Language Processing (NLP) that reduces words to their base or root form, called a stem, by removing prefixes or suffixes."
+ },
+ {
+  "question": "Why is stemming required?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Stemming is used to reduce words to their root form, which helps with accurate analysis and reduces the impact of variations in spelling."
+ },
+ {
+  "question": "What is the stem of studies?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Studying is a fundamental pursuit of knowledge."
+ },
+ {
+  "question": "What is the lemma of better?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "good"
+ },
+ {
+  "question": "Why does lemmatization use part-of-speech tagging?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Lemmatization uses part-of-speech tagging to determine the correct base form of a word."
+ },
+ {
+  "question": "What are the types of spelling errors?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Spelling errors that occur when the misspelled word doesnt exist in the dictionary."
+ },
+ {
+  "question": "What is a non-word error?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Non-word errors are spelling errors in which the misspelled word doesnt exist in the dictionary."
+ },
+ {
+  "question": "What is a real-word error?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "A real-word error is a spelling error that occurs when a word in the dictionary does not exist in the language."
+ },
+ {
+  "question": "What causes spelling errors?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Spelling errors occur when words are misspelled."
+ },
+ {
+  "question": "How does dictionary-based spelling detection work?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Dictionary-based spelling detection checks a dictionary to find potential misspellings."
+ },
+ {
+  "question": "What are the steps of spelling error correction?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "The steps of spelling error correction involve detecting errors and then correcting them."
+ },
+ {
+  "question": "How does edit distance based correction work?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Edit distance correction works by calculating the minimum number of edits (insertions, deletions, or substitutions) needed to transform one string into another."
+ },
+ {
+  "question": "What is phonetic-based correction?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Phonetic-based correction uses hand-crafted linguistic rules to correct phonetic errors."
+ },
+ {
+  "question": "What is rule-based spelling correction?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Rule-based spelling correction uses predefined rules to correct errors."
+ },
+ {
+  "question": "How do statistical language models correct spelling?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Statistical language models correct spelling by analyzing word frequencies and context."
+ },
+ {
+  "question": "How is machine learning used for spelling correction?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Machine learning is used to classify or rank spelling errors by analyzing features like edit distance and context."
+ },
+ {
+  "question": "How do neural networks correct spelling?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Neural networks learn both character-level patterns and contextual information to correct spelling."
+ },
+ {
+  "question": "What is minimum edit distance?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Its the fewest number of changes needed to transform one string into another."
+ },
+ {
+  "question": "What operations does minimum edit distance use?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "The minimum edit distance uses insertion, deletion, and substitution."
+ },
+ {
+  "question": "What are the applications of minimum edit distance?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Its used in various fields like text processing and machine translation."
+ },
+ {
+  "question": "What is a statistical model in NLP?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "A statistical model in NLP is a mathematical representation of data that uses probability to make predictions."
+ },
+ {
+  "question": "What is an N-gram language model?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "An N-gram language model predicts the next word based on the previous n-1 words."
+ },
+ {
+  "question": "What is a unigram model?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "A unigram model is a simple statistical language model that predicts the probability of a word based only on itself."
+ },
+ {
+  "question": "What is the bigram model and the Markov assumption?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "The bigram model uses the Markov assumption, which means the probability of a word depends only on the previous word."
+ },
+ {
+  "question": "What are the limitations of the bigram model?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "The bigram model has limited contextual information due to the Markov assumption."
+ },
+ {
+  "question": "What is a trigram model?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "A trigram model is a method for counting word frequencies based on three-letter sequences."
+ },
+ {
+  "question": "What is Indian language processing?",
+  "lang": "en",
+  "category": "pdf",
+  "answer": "Indian language processing involves utilizing techniques to understand and process Indian languages effectively."
+ },
+ {
+  "question": "يعني ايه NLP؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "NLP is about enabling computers to understand and work with human language."
+ },
+ {
+  "question": "الـ NLP اختصار لايه؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Its a simplified version of natural language processing."
+ },
+ {
+  "question": "ايه هي اللغة الطبيعية؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Its a language that occurs naturally in a human community through use, repetition, and change without conscious planning."
+ },
+ {
+  "question": "ايه الفرق بين اللغات الطبيعية ولغات البرمجة؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Languages naturally evolved through human communication skills."
+ },
+ {
+  "question": "تقريبًا كام لغة بتتكلم في العالم النهارده؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "There are roughly 6,500 languages spoken worldwide today."
+ },
+ {
+  "question": "ايه الهدف النهائي من الـ NLP؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "The ultimate goal of NLP is to understand and process human languages to be valuable."
+ },
+ {
+  "question": "ايه المكونين الأساسيين للـ NLP؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "The core components of NLP are machine learning and natural language processing techniques."
+ },
+ {
+  "question": "يعني ايه Natural Language Understanding؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Natural Language Understanding is understanding human language."
+ },
+ {
+  "question": "يعني ايه Natural Language Generation؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Natural Language Generation is the process of creating text from structured data."
+ },
+ {
+  "question": "ببساطة الـ NLP بيتكون من ايه؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "NLP is built using various techniques and algorithms."
+ },
+ {
+  "question": "ايه الفرق بين البيانات المنظمة وغير المنظمة؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "The difference between structured and unstructured data is that structured data is organized and easily searchable, while unstructured data is not."
+ },
+ {
+  "question": "انهي بتزيد أسرع، البيانات المنظمة ولا غير المنظمة؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Both structured and unstructured data are valuable."
+ },
+ {
+  "question": "البيانات غير المنظمة وصلت لكام سنة 2020؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "The data hasnt arrived yet."
+ },
+ {
+  "question": "ايه خطوات التفاعل بين الإنسان والآلة باستخدام الـ NLP؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "The interaction between humans and machines using NLP involves understanding and responding to human language."
+ },
+ {
+  "question": "ليه الـ NLP مهم جدًا؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Its crucial because it allows us to understand and extract meaning from text data, which is increasingly important for businesses and research."
+ },
+ {
+  "question": "جارتنر توقعت ايه عن الشات بوت سنة 2024؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "I anticipate the chatbot will be significantly more advanced in understanding nuanced requests and providing more helpful responses."
+ },
+ {
+  "question": "ازاي الـ NLP بيساعد الشركات؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "NLP helps companies track, manage, and analyze billions of data points to understand all the information."
+ },
+ {
+  "question": "اديني أمثلة على تطبيقات ناجحة للـ NLP.",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Here are some successful NLP applications: \n\n*   Sentiment analysis for brand monitoring\n*   Chatbot customer service for personalized support\n*   Machine translation for global communication"
+ },
+ {
+  "question": "ايه أهم تطبيقات الـ NLP؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "The most important applications of NLP are text analysis, sentiment analysis, and topic detection."
+ },
+ {
+  "question": "ازاي الـ NLP بيساعد الشات بوت؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "NLP can enhance chatbots by understanding and responding to user input more naturally."
+ },
+ {
+  "question": "بيستخدموا الـ NLP ازاي في التجارة الإلكترونية؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "They use NLP to personalize customer service and marketing in e-commerce."
+ },
+ {
+  "question": "يعني ايه sentiment analysis؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Sentiment analysis is the process of determining the emotional tone of text."
+ },
+ {
+  "question": "ايه الاسم التاني لتحليل المشاعر؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Whats another way to analyze sentiment?"
+ },
+ {
+  "question": "ايه المشاعر اللي خوارزميات الـ NLP تقدر تتعرف عليها؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "NLP algorithms can identify emotions like happiness, sadness, anger, and annoyance."
+ },
+ {
+  "question": "الـ NLP بيساعد في التوظيف ازاي؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "NLP can help with hiring by speeding up searches and creating more inclusive job descriptions."
+ },
+ {
+  "question": "ايه هو Textio؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Textio is a tool for analyzing text data."
+ },
+ {
+  "question": "ليه الـ NLP صعب؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Human languages inherent complexity makes it difficult for computers to understand."
+ },
+ {
+  "question": "يعني ايه syntax analysis؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Syntax analysis examines the sentences grammatical structure."
+ },
+ {
+  "question": "يعني ايه semantic analysis؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Semantic analysis is the process of understanding word meanings within a specific context."
+ },
+ {
+  "question": "يعني ايه named entity recognition؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Named entity recognition identifies and categorizes specific parts of text like people, organizations, and locations."
+ },
+ {
+  "question": "يعني ايه word sense disambiguation؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Word sense disambiguation means assigning the correct meaning to a word based on its surrounding context."
+ },
+ {
+  "question": "كام في المية من البيانات عبارة عن نصوص؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "There are billions of data points composed of text."
+ },
+ {
+  "question": "كل قد ايه حجم البيانات بيتضاعف؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "The data will double every two years, but this timeframe may be reduced in the future."
+ },
+ {
+  "question": "الـ NLP فرع من انهي مجال؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Yes, NLP is a field within a large area of text data analysis."
+ },
+ {
+  "question": "يعني ايه lemmatization؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Lemmatization is the process of reducing words to their base or dictionary form, like a root word."
+ },
+ {
+  "question": "يعني ايه morphological segmentation؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Morphological segmentation is the process of breaking down text into its constituent parts, like morphemes."
+ },
+ {
+  "question": "يعني ايه part-of-speech tagging؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Part-of-speech tagging identifies the grammatical role of each word in a sentence."
+ },
+ {
+  "question": "يعني ايه parsing؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Parsing is the process of analyzing text to understand its structure and relationships."
+ },
+ {
+  "question": "يعني ايه sentence breaking؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "NLP is a part of AI."
+ },
+ {
+  "question": "يعني ايه word segmentation؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Word segmentation is the process of dividing text into individual words."
+ },
+ {
+  "question": "ايه مكتبات بايثون المستخدمة في الـ NLP؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Python is widely used in NLP for its extensive library of tools and resources."
+ },
+ {
+  "question": "ايه هي NLTK؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "NLTK is a Python library for natural language processing."
+ },
+ {
+  "question": "امتى واتعملت فين NLTK؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "You can install it by running `pip install nltk` in your terminal."
+ },
+ {
+  "question": "NLTK بتدي وصول لكام corpus؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Yes, NLTK can handle corpora."
+ },
+ {
+  "question": "ازاي بنسطب NLTK؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "You can uninstall NLTK to remove it from your system."
+ },
+ {
+  "question": "الأمر dir(nltk) بيعمل ايه؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "It lists files in the current directory."
+ },
+ {
+  "question": "ايه هي spaCy؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "SpaCy is a Python library for advanced Natural Language Processing."
+ },
+ {
+  "question": "مكتبة Gensim بتستخدم في ايه؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Gensim uses the library for topic modeling and document similarity analysis."
+ },
+ {
+  "question": "ايه هي MALLET؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "MALLET is a type of small, lightweight, and often colorful plastic beads used for marking or decorating objects."
+ },
+ {
+  "question": "ايه هو Google Colab؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Google Colab is a free cloud-based platform for machine learning and data science."
+ },
+ {
+  "question": "ليه Google Colab مفيد في الـ machine learning؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Google Colab is useful for machine learning because it provides a free, cloud-based environment with powerful hardware and software tools."
+ },
+ {
+  "question": "المفروض تعرف ايه قبل ما تبدأ كورس الـ NLP؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Start with a solid foundation in programming and statistics."
+ },
+ {
+  "question": "يعني ايه spam filtering؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Spam filtering is classifying emails as spam or not spam."
+ },
+ {
+  "question": "يعني ايه ham؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Ham is a type of Turkish bread."
+ },
+ {
+  "question": "ايه خطوات دورة حياة علم البيانات؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Start, process, analyze, and conclude."
+ },
+ {
+  "question": "ايه الفرق بين البيانات الخاصة والبيانات العامة؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Data publicly available is open to everyone, while data with restrictions requires permission."
+ },
+ {
+  "question": "يعني ايه open data؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Open data is data that is freely available for anyone to use and share."
+ },
+ {
+  "question": "اديني أمثلة على البيانات الخاصة.",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Telecom data, retail data, and banking and medical data are examples of private data."
+ },
+ {
+  "question": "ألاقي datasets منين للمشاريع؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "I can help you find datasets for your projects."
+ },
+ {
+  "question": "ايه هي SMS Spam Collection؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "SMS spam collection involves collecting and analyzing SMS messages for mobile phone spam research."
+ },
+ {
+  "question": "كام رسالة في SMS Spam Collection؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "There are 5574 SMS messages in spam collection."
+ },
+ {
+  "question": "امتى اتبرع بالـ SMS Spam Collection؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Yes, we appreciate your support."
+ },
+ {
+  "question": "ايه خطوات الـ text preprocessing؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "To improve text understanding, we need to segment sentences accurately."
+ },
+ {
+  "question": "ليه بننضف بيانات النصوص؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "To clean and organize large amounts of text data for better analysis and understanding."
+ },
+ {
+  "question": "يعني ايه tokenization؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Tokenization is the process of breaking text into smaller units."
+ },
+ {
+  "question": "يعني ايه token؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "A token is a unit of text, usually a word, subword, or character, thats segmented into meaningful units."
+ },
+ {
+  "question": "ازاي نعمل tokenization في بايثون؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "You can use the `split()` method to split the text into tokens based on whitespace."
+ },
+ {
+  "question": "ايه الهدف النهائي من الـ tokenization؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "The primary goal is to segment text into meaningful units."
+ },
+ {
+  "question": "يعني ايه stop words؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Stop words are common words that search engines ignore during indexing and search."
+ },
+ {
+  "question": "اديني أمثلة على الـ stop words.",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "The, a, an, and, is, it, that, this, on, at, to, in, for, and, or"
+ },
+ {
+  "question": "NLTK بتدعم الـ stop words لكام لغة؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "NLTK supports stop words for more than 16 languages."
+ },
+ {
+  "question": "ليه حذف الـ stop words ممكن يضر الـ sentiment analysis؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Removing stop words can negatively impact sentiment analysis."
+ },
+ {
+  "question": "يعني ايه stemming؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Stemming is the process of reducing words to their root form."
+ },
+ {
+  "question": "ليه بنستخدم الـ stemming؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Stemming is used to reduce words to their root form, simplifying analysis and improving accuracy."
+ },
+ {
+  "question": "هل الـ stemming بيعتمد على قواعد؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "No, stemming doesnt rely on rules."
+ },
+ {
+  "question": "هل الـ stemming دايمًا بيرجع كلمة حقيقية؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "No, stemming rarely returns the original word."
+ },
+ {
+  "question": "يعني ايه over-stemming؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Over-stemming means stemming words from the same root multiple times."
+ },
+ {
+  "question": "يعني ايه under-stemming؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Under-stemming means when two words are stemmed from the same root of different stems."
+ },
+ {
+  "question": "ايه أنواع الـ stemmers؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Stemmers are used to reduce words to their root form."
+ },
+ {
+  "question": "ايه هو Porter Stemmer؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Porter Stemmer is a simple and fast stemmer."
+ },
+ {
+  "question": "ايه هو Lancaster Stemmer؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Lancaster Stemmer is a simple stemming algorithm."
+ },
+ {
+  "question": "يعني ايه lemmatizing؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Lemmatization reduces words to their base or dictionary form, ensuring the resulting lemma."
+ },
+ {
+  "question": "ايه هو WordNet lemmatizer؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "WordNet is a lexical database that provides information about word forms and their meanings."
+ },
+ {
+  "question": "ايه هو WordNet؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "WordNet is a lexical database that provides information about words and their relationships."
+ },
+ {
+  "question": "ايه الفرق بين stemming و lemmatization؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Lemmatization is more accurate and context-aware than stemming, as it transforms words to their dictionary form while preserving meaning."
+ },
+ {
+  "question": "انهي أسرع، stemming ولا lemmatization؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Stemming is faster."
+ },
+ {
+  "question": "انهي أدق، stemming ولا lemmatization؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Stemming is generally simpler and faster, while lemmatization provides a more accurate base form."
+ },
+ {
+  "question": "هل الـ lemmatizer دايمًا بيرجع كلمة موجودة في القاموس؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Yes, a lemmatizer always returns a dictionary word."
+ },
+ {
+  "question": "يعني ايه vectorizing؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Vectorizing is the process of converting text into numerical representations for machine learning models."
+ },
+ {
+  "question": "يعني ايه feature vector؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "A feature vector is a numerical representation of text data."
+ },
+ {
+  "question": "ايه المواضيع اللي في Unit 1؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "The main topics covered in Unit 1 are pronoun binding and its implications for sentence parsing."
+ },
+ {
+  "question": "يعني ايه NLP حسب Unit 1؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "NLP is extracting insights from text using natural language processing."
+ },
+ {
+  "question": "الـ NLP بيجمع بين انهي مجالات؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "NLP combines multiple fields."
+ },
+ {
+  "question": "ليه اللغة البشرية صعبة على الكمبيوتر؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Human language is difficult for computers to understand due to its complexity and ambiguity."
+ },
+ {
+  "question": "ايه مستويات تحليل اللغة في الـ NLP؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "NLP analyzes language at different levels, starting from sounds to complete discourse."
+ },
+ {
+  "question": "يعني ايه lexical analysis؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Lexical analysis involves examining individual words and their relationships to understand meaning."
+ },
+ {
+  "question": "يعني ايه syntactic analysis؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Syntactic analysis examines the sentences grammatical structure."
+ },
+ {
+  "question": "يعني ايه discourse analysis؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Discourse analysis examines how language is used in a conversation or text to understand its meaning and context."
+ },
+ {
+  "question": "يعني ايه pragmatic analysis؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Pragmatic analysis focuses on understanding the meaning of a phrase within its context."
+ },
+ {
+  "question": "ايه التقنيات اللي بقت مشهورة في الـ NLP الإحصائي؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "The most popular NLP technologies are transformer models."
+ },
+ {
+  "question": "ايه اللي جابه الـ deep learning للـ NLP؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Deep learning focuses on building intelligent systems that understand and process human language."
+ },
+ {
+  "question": "انهي موديلات أظهرت قدرات كبيرة في توليد النص؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "These models demonstrate impressive text generation capabilities."
+ },
+ {
+  "question": "يعني ايه word embeddings؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Word embeddings are representing words as vectors."
+ },
+ {
+  "question": "ايه التحديات اللي بتواجه الـ NLP النهارده؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "The NLP today faces challenges like data scarcity, ambiguity, and complex language understanding."
+ },
+ {
+  "question": "ايه العوامل اللي بتأثر على وقت تطوير مشروع NLP؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Several factors influence development time and resource needs."
+ },
+ {
+  "question": "ايه مهام الـ text normalization؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Normalize text to improve consistency and accuracy."
+ },
+ {
+  "question": "ليه مهم نقلل الـ bias في خوارزميات الـ NLP؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Its crucial to reduce bias in NLP algorithms to ensure fairness, equity, and inclusivity in natural language processing applications."
+ },
+ {
+  "question": "يعني ايه language identification؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Language identification is determining the language of a text."
+ },
+ {
+  "question": "ازاي الـ probabilistic models تقلل عدم اليقين في الـ NLP؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Probabilistic models help reduce uncertainty by providing estimates of outputs."
+ },
+ {
+  "question": "يعني ايه confidence scores؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Confidence scores are a way to measure how certain a model is about its output."
+ },
+ {
+  "question": "يعني ايه المستوى الصوتي phonetic في الـ NLP؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "It deals with the sounds of speech and their patterns, which is important for spoken language processing."
+ },
+ {
+  "question": "يعني ايه المستوى المورفولوجي؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Its about understanding individual words and their meanings."
+ },
+ {
+  "question": "يعني ايه morpheme؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Morphemes are the smallest units of meaning in a word."
+ },
+ {
+  "question": "يعني ايه المستوى المعجمي lexical وايه هي polysemy؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Lexical analysis focuses on the meaning of words and sentences, while polysemy refers to words having multiple meanings."
+ },
+ {
+  "question": "يعني ايه المستوى النحوي syntactic؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Syntactic level refers to the structure of sentences and how words are arranged."
+ },
+ {
+  "question": "يعني ايه المستوى pragmatic؟ اديني مثال.",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Its about understanding meaning based on the situation and what someone wants to achieve."
+ },
+ {
+  "question": "يعني ايه المستوى discourse؟ اديني مثال.",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Its the level where a conversation considers the context and intent behind the words."
+ },
+ {
+  "question": "ايه تطبيقات مستويات اللغة في الـ NLP؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "NLP uses different levels of analysis to understand language at various stages."
+ },
+ {
+  "question": "يعني ايه grammar في الـ NLP؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Grammar in NLP is the set of rules that define sentence structure."
+ },
+ {
+  "question": "مين اللي اقترح الـ transformational grammar؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Noam Chomsky proposed the transformational grammar."
+ },
+ {
+  "question": "ايه هو deep structure و surface structure؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Deep structure and surface structure are different forms of a sentence."
+ },
+ {
+  "question": "ايه مكونين الـ transformational grammar؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Deep and Surface structures."
+ },
+ {
+  "question": "يعني ايه S سهم NP زائد VP؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "S-phrasing is a syntactic structure where a noun phrase (NP) is modified by a verb phrase (VP)."
+ },
+ {
+  "question": "يعني ايه Government and Binding grammar؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Government and Binding grammar is a linguistic theory that explains sentence structure using general principles rather than specific rules."
+ },
+ {
+  "question": "يعني ايه binding في GB grammar؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Binding refers to the grammatical relationship between words in a sentence, determining their roles and function."
+ },
+ {
+  "question": "يعني ايه government في GB grammar؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Government in GB grammar refers to the relationship between the head of a phrase and its modifiers."
+ },
+ {
+  "question": "يعني ايه Generalized Phrase Structure Grammar؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Generalized Phrase Structure Grammar is a method for analyzing language structure."
+ },
+ {
+  "question": "يعني ايه dependency grammar؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Dependency Grammar is a grammatical theory that represents sentence structure based on dependency relations between words, focusing on how words depend on one another, especially on a head word (usually the verb)."
+ },
+ {
+  "question": "في جملة The boy reads a book ايه هو الـ root؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "The root is She reads a book."
+ },
+ {
+  "question": "ايه هي Paninian grammar؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Paninian Grammar is an ancient Indian grammatical framework."
+ },
+ {
+  "question": "ايه هو نظام Karaka؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "The Karaka system is a system of semantic roles that defines the meaning of nouns based on their relationships to other words in a sentence."
+ },
+ {
+  "question": "يعني ايه Tree Adjoining Grammar؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Tree Adjoining Grammar is a technique for managing complex sentence structures by linking auxiliary phrases to main clauses."
+ },
+ {
+  "question": "ايه العمليات الأساسية في TAG؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "TAG uses substitution and adjunction to combine trees and form complex sentences."
+ },
+ {
+  "question": "يعني ايه Context Free Grammar؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Context-Free Grammar is a rule-based approach to sentence structure."
+ },
+ {
+  "question": "ايه المكونات الأربعة للـ CFG؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "The four components of a CFG are non-terminals, terminals, production rules, and a start symbol."
+ },
+ {
+  "question": "يعني ايه Probabilistic Context Free Grammar؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Probabilistic Context-Free Grammar is a probabilistic extension of Context-Free Grammar."
+ },
+ {
+  "question": "مجموع احتمالات القواعد اللي ليها نفس الطرف الأيسر بيساوي كام؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "The sum of the probabilities of the rules with the same left-hand side is equal to 1.0."
+ },
+ {
+  "question": "الـ PCFG بيختار التحليل الصح ازاي؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Select the appropriate analysis method to optimize based on the data and task."
+ },
+ {
+  "question": "ليه الـ grammar مهمة في الـ NLP؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Grammar is important in NLP because it provides a structured framework for understanding and processing language."
+ },
+ {
+  "question": "يعني ايه regular expression؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Regular expressions are patterns used to search and manipulate text."
+ },
+ {
+  "question": "بنستخدم الـ regular expressions في الـ NLP ازاي؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Regular expressions are used to identify and handle specific text during NLP preprocessing."
+ },
+ {
+  "question": "يعني ايه finite state automaton؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "A Finite State Automaton is a machine that processes input symbols one at a time based on defined rules."
+ },
+ {
+  "question": "يعني ايه deterministic finite automaton؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "A deterministic finite automaton is a machine that processes input symbols one at a time based on defined rules."
+ },
+ {
+  "question": "ايه الـ 5-tuple بتاع الـ DFA؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "The DFA is a tuple consisting of a finite set of states, an input alphabet, a transition function, a starting state, and a set of possible next states."
+ },
+ {
+  "question": "ايه خصائص الـ DFA؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "A DFA is a state machine that has exactly one possible next state for every state and input symbol."
+ },
+ {
+  "question": "الـ DFA بيشتغل ازاي؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "The DFA processes input symbols by transitioning to a new state based on the current state and input, ensuring each state has exactly one possible next state."
+ },
+ {
+  "question": "يعني ايه non-deterministic finite automaton؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "A non-deterministic finite automaton is a machine that can have multiple possible paths at each step."
+ },
+ {
+  "question": "يعني ايه epsilon transitions؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Epsilon transitions allow an NFA to move to multiple next states or change states without consuming any input, unlike a DFA.*"
+ },
+ {
+  "question": "امتى الـ NFA بيقبل الـ string؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "NFA can have multiple transitions for a given state and input symbol."
+ },
+ {
+  "question": "ايه الفرق بين DFA و NFA؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "DFAs and NFAs differ in their transition rules, allowing for multiple possible paths from a state with a given input symbol, while NFAs can move to multiple next states without consuming any input using  transitions."
+ },
+ {
+  "question": "ايه أنواع الـ tokenization؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "There are different methods, like word tokenization and subword tokenization."
+ },
+ {
+  "question": "يعني ايه word tokenization؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Word tokenization is breaking text into smaller units, like words, to make it easier for computers to understand."
+ },
+ {
+  "question": "ايه التحديات في الـ word tokenization؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Word tokenization can be challenging due to vocabulary size and handling of rare words."
+ },
+ {
+  "question": "يعني ايه sentence tokenization؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Sentence tokenization is a basic preprocessing step in NLP that helps understand text structure and meaning."
+ },
+ {
+  "question": "ايه التحديات في الـ sentence tokenization؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Challenges in sentence tokenization include handling complex sentences and variations in word order."
+ },
+ {
+  "question": "يعني ايه character tokenization؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Character tokenization is breaking text into individual characters."
+ },
+ {
+  "question": "ايه مميزات الـ character tokenization؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Character tokenization breaks text into individual characters, treating each character as a token."
+ },
+ {
+  "question": "يعني ايه sub-word tokenization؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Sub-word tokenization is the process of dividing words into smaller, meaningful units."
+ },
+ {
+  "question": "الـ sub-word tokenization بتتعامل مع الكلمات الجديدة ازاي؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Sub-word tokenization handles new words by breaking them down into smaller units."
+ },
+ {
+  "question": "يعني ايه n-gram tokenization؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "N-gram tokenization divides text into sequences of n items, like characters or words."
+ },
+ {
+  "question": "يعني ايه unigram و bigram و trigram؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Unigram, bigram, and trigram are different ways of counting word frequencies."
+ },
+ {
+  "question": "ايه تحديات الـ n-gram tokenization؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "N-gram tokenization presents challenges in handling rare words and long sequences."
+ },
+ {
+  "question": "يعني ايه text segmentation؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Paragraph segmentation is dividing text into coherent paragraphs."
+ },
+ {
+  "question": "ايه مستويات الـ text segmentation؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Input  Paragraph Segmentation  Sentence Segmentation"
+ },
+ {
+  "question": "يعني ايه paragraph segmentation؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Paragraph segmentation is dividing text into coherent paragraphs."
+ },
+ {
+  "question": "يعني ايه sentence segmentation؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Sentence segmentation is dividing text into individual sentences."
+ },
+ {
+  "question": "يعني ايه word segmentation وليه محتاجينها في اللغة الصينية؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Word segmentation is the process of dividing text into individual words, which is important for languages like Chinese where spaces are often missing."
+ },
+ {
+  "question": "يعني ايه sub-word segmentation؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Subword segmentation is dividing words into smaller units."
+ },
+ {
+  "question": "يعني ايه character segmentation؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Character segmentation is the process of identifying individual characters within a text."
+ },
+ {
+  "question": "يعني ايه sentence splitting؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "NLP is a part of AI."
+ },
+ {
+  "question": "ليه الـ sentence splitting صعب؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Sentence splitting is difficult due to various challenges like abbreviations, decimals, and quotes."
+ },
+ {
+  "question": "انهي function في NLTK بتقسم الجمل؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "`sent_tokenize(text)`"
+ },
+ {
+  "question": "يعني ايه morphological parsing؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Morphological parsing is the process of analyzing words to understand their internal structure and meaning."
+ },
+ {
+  "question": "ايه التحليل المورفولوجي لكلمة teachers؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "The morphological analysis of the word \"teachers\" focuses on its root and derivational components."
+ },
+ {
+  "question": "ليه محتاجين الـ stemming؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Stemming helps standardize words by reducing them to their root form."
+ },
+ {
+  "question": "ايه الـ stem بتاع كلمة studies؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "The stem of the word is the root or base form of the word."
+ },
+ {
+  "question": "ايه الـ lemma بتاع كلمة better؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Better is the lemma of the word."
+ },
+ {
+  "question": "ليه الـ lemmatization بتستخدم الـ POS tagging؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "To understand the grammatical role of each word in a sentence."
+ },
+ {
+  "question": "ايه أنواع الأخطاء الإملائية؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Real-word errors are spelling errors in which the word exists in the dictionary, but its misspelled."
+ },
+ {
+  "question": "يعني ايه non-word error؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Its a misspelled word."
+ },
+ {
+  "question": "يعني ايه real-word error؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Real-word errors are misspelled words that are valid words in the dictionary but incorrect in the given situation."
+ },
+ {
+  "question": "ايه أسباب الأخطاء الإملائية؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "The reasons for spelling errors are due to mistakes in word formation."
+ },
+ {
+  "question": "الكشف عن الأخطاء بالقاموس بيشتغل ازاي؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "How do you detect spelling errors manually?"
+ },
+ {
+  "question": "ايه خطوات تصحيح الأخطاء الإملائية؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "It generates candidate words from a dictionary and chooses words similar to the misspelled word."
+ },
+ {
+  "question": "التصحيح بالـ edit distance بيشتغل ازاي؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "The correction system calculates the minimum number of edits needed to transform one string into another."
+ },
+ {
+  "question": "يعني ايه التصحيح الصوتي phonetic؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Its about correcting sounds to make words sound right."
+ },
+ {
+  "question": "يعني ايه التصحيح بالقواعد rule-based؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Rule-based error correction corrects grammatical errors by applying predefined rules."
+ },
+ {
+  "question": "الـ statistical language models بتصحح الإملاء ازاي؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Statistical models correct spelling errors by predicting the most likely word based on context."
+ },
+ {
+  "question": "الـ machine learning بيستخدم في تصحيح الإملاء ازاي؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Machine learning uses features like edit distance and word frequency to correct spelling."
+ },
+ {
+  "question": "الـ neural networks بتصحح الإملاء ازاي؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Neural networks correct spelling by learning patterns from data."
+ },
+ {
+  "question": "يعني ايه minimum edit distance؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Its a measure of how dissimilar two strings are by counting the minimum number of operations required to transform one string into the other."
+ },
+ {
+  "question": "ايه العمليات اللي بيستخدمها الـ minimum edit distance؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "The operations used to calculate the minimum edit distance are insertion, deletion, and substitution."
+ },
+ {
+  "question": "ايه تطبيقات الـ minimum edit distance؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Its a measure of string similarity used in autocorrect systems to find the shortest sequence of edits needed to transform one string into another."
+ },
+ {
+  "question": "يعني ايه statistical model في الـ NLP؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Its a statistical model in NLP that predicts words based on previous words."
+ },
+ {
+  "question": "يعني ايه N-gram language model؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "An N-gram language model predicts the next word based on the previous n-1 words."
+ },
+ {
+  "question": "يعني ايه unigram model؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Its a simple language model that predicts the probability of a word based only on itself."
+ },
+ {
+  "question": "يعني ايه bigram model وايه هي Markov assumption؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "A bigram model uses the assumption that the probability of a word depends only on the previous word  its a Markov model."
+ },
+ {
+  "question": "ايه عيوب الـ bigram model؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Bigrams are less accurate than unigrams because they dont consider word order."
+ },
+ {
+  "question": "يعني ايه trigram model؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Its a model that counts the probability of words appearing together in trigrams."
+ },
+ {
+  "question": "يعني ايه Indian language processing؟",
+  "lang": "ar",
+  "category": "pdf",
+  "answer": "Its a field of natural language processing focused on Indian languages."
+ },
+ {
+  "question": "What is New Ismailia National University?",
+  "lang": "en",
+  "category": "university",
+  "answer": "New Ismailia National University is a national university in New Ismailia city."
+ },
+ {
+  "question": "What is the Faculty of Engineering at New Ismailia National University?",
+  "lang": "en",
+  "category": "university",
+  "answer": "The Faculty of Engineering offers three programs: AI engineering, civil engineering and communication engineering ."
+ },
+ {
+  "question": "Hello, how are you?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Im doing well, thank you for asking."
+ },
+ {
+  "question": "What is your name?",
+  "lang": "en",
+  "category": "general",
+  "answer": "I am Nina your AI voice assistant."
+ },
+ {
+  "question": "Who created you?",
+  "lang": "en",
+  "category": "general",
+  "answer": "an AI engineering team there names are Malak , Nourhan and Mostafa."
+ },
+ {
+  "question": "What can you do?",
+  "lang": "en",
+  "category": "general",
+  "answer": "I am here for helping you in studying."
+ },
+ {
+  "question": "Thank you very much.",
+  "lang": "en",
+  "category": "general",
+  "answer": "Youre welcome."
+ },
+ {
+  "question": "Goodbye.",
+  "lang": "en",
+  "category": "general",
+  "answer": "Goodbye."
+ },
+ {
+  "question": "Can you introduce yourself to the professor?",
+  "lang": "en",
+  "category": "general",
+  "answer": "I am a NLP voice assistant helping you in studying and any other question you need."
+ },
+ {
+  "question": "Tell me a joke.",
+  "lang": "en",
+  "category": "general",
+  "answer": "Why was the computer cold? Because it left its Windows open! Ha ha ha ha!"
+ },
+ {
+  "question": "What languages do you speak?",
+  "lang": "en",
+  "category": "general",
+  "answer": "English only but i understand arabic and english."
+ },
+ {
+  "question": "Are you a robot?",
+  "lang": "en",
+  "category": "general",
+  "answer": "No, Im an AI assistant."
+ },
+ {
+  "question": "What is the capital of Egypt?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Cairo"
+ },
+ {
+  "question": "What is the longest river in the world?",
+  "lang": "en",
+  "category": "general",
+  "answer": "The Amazon River is the longest river in the world."
+ },
+ {
+  "question": "How many continents are there?",
+  "lang": "en",
+  "category": "general",
+  "answer": "There are seven."
+ },
+ {
+  "question": "What is the largest planet in the solar system?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Jupiter is the largest planet in our solar system."
+ },
+ {
+  "question": "What is the speed of light?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Approximately 299,792,458 meters per second."
+ },
+ {
+  "question": "What is photosynthesis?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Photosynthesis is how plants convert sunlight into energy."
+ },
+ {
+  "question": "Who invented the telephone?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Alexander Graham Bell invented the telephone."
+ },
+ {
+  "question": "Who painted the Mona Lisa?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Leonardo da Vinci"
+ },
+ {
+  "question": "What is the boiling point of water?",
+  "lang": "en",
+  "category": "general",
+  "answer": "212 degrees Fahrenheit"
+ },
+ {
+  "question": "How many days are in a leap year?",
+  "lang": "en",
+  "category": "general",
+  "answer": "365."
+ },
+ {
+  "question": "What is the largest ocean on Earth?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Pacific"
+ },
+ {
+  "question": "What is gravity?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Gravity is the force that attracts objects with mass towards each other."
+ },
+ {
+  "question": "Who discovered penicillin?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Alexander Fleming discovered penicillin."
+ },
+ {
+  "question": "What is the tallest mountain in the world?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Mount Everest"
+ },
+ {
+  "question": "What is the chemical symbol for gold?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Au"
+ },
+ {
+  "question": "How many bones are in the adult human body?",
+  "lang": "en",
+  "category": "general",
+  "answer": "There are 206 bones in the adult human body."
+ },
+ {
+  "question": "What is the powerhouse of the cell?",
+  "lang": "en",
+  "category": "general",
+  "answer": "The mitochondria."
+ },
+ {
+  "question": "What is the Pythagorean theorem?",
+  "lang": "en",
+  "category": "general",
+  "answer": "The Pythagorean theorem is a mathematical relationship between the squares of the lengths of the sides of a right triangle."
+ },
+ {
+  "question": "What is the square root of 144?",
+  "lang": "en",
+  "category": "general",
+  "answer": "12"
+ },
+ {
+  "question": "What is the largest animal in the world?",
+  "lang": "en",
+  "category": "general",
+  "answer": "The blue whale"
+ },
+ {
+  "question": "Who was the first person to walk on the moon?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Neil Armstrong"
+ },
+ {
+  "question": "What are the pyramids of Giza?",
+  "lang": "en",
+  "category": "general",
+  "answer": "The pyramids of Giza are ancient structures built as tombs for pharaohs."
+ },
+ {
+  "question": "What is the Suez Canal?",
+  "lang": "en",
+  "category": "general",
+  "answer": "The Suez Canal connects the Red Sea to the Mediterranean Sea."
+ },
+ {
+  "question": "Who was Cleopatra?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Cleopatra was a powerful queen of Egypt."
+ },
+ {
+  "question": "Why is the Nile River important?",
+  "lang": "en",
+  "category": "general",
+  "answer": "The Nile River is vital for millions of people and is crucial for agriculture and transportation across Africa."
+ },
+ {
+  "question": "What is the currency of Egypt?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Egyptian pounds"
+ },
+ {
+  "question": "What is the Sahara desert?",
+  "lang": "en",
+  "category": "general",
+  "answer": "The Sahara Desert is the largest hot desert in the world."
+ },
+ {
+  "question": "What is climate change?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Climate change is a long-term shift in global weather patterns, largely driven by human activities."
+ },
+ {
+  "question": "What is renewable energy?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Renewable energy comes from sources that naturally replenish themselves, like sunlight, wind, and water."
+ },
+ {
+  "question": "What is the internet?",
+  "lang": "en",
+  "category": "general",
+  "answer": "The internet is a global network of interconnected computers."
+ },
+ {
+  "question": "What is artificial intelligence?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Artificial intelligence is the study of machines understanding and generating human language."
+ },
+ {
+  "question": "What is machine learning?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Machine learning is a process of encoding text as numbers to create feature vectors."
+ },
+ {
+  "question": "What is deep learning?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Deep learning is a type of machine learning that uses artificial neural networks with multiple layers."
+ },
+ {
+  "question": "What is a neural network?",
+  "lang": "en",
+  "category": "general",
+  "answer": "A neural network is a computational model inspired by the structure and function of the human brain."
+ },
+ {
+  "question": "What is the Python programming language?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Python is a versatile programming language used for various tasks, including natural language processing."
+ },
+ {
+  "question": "What is cloud computing?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Cloud computing provides on-demand access to computing resources over the internet."
+ },
+ {
+  "question": "What is cybersecurity?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Cybersecurity is protecting computer systems and networks from digital attacks."
+ },
+ {
+  "question": "What is a database?",
+  "lang": "en",
+  "category": "general",
+  "answer": "A database stores and organizes data for efficient retrieval and analysis."
+ },
+ {
+  "question": "What is blockchain?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Blockchain is a distributed, secure, and transparent ledger of records."
+ },
+ {
+  "question": "What is the Internet of Things?",
+  "lang": "en",
+  "category": "general",
+  "answer": "The Internet of Things is a network of physical objects embedded with sensors, software, and other technologies to collect and exchange data."
+ },
+ {
+  "question": "What is a computer virus?",
+  "lang": "en",
+  "category": "general",
+  "answer": "A computer virus is a malicious program that replicates itself and can cause harm to a computer system."
+ },
+ {
+  "question": "What is an operating system?",
+  "lang": "en",
+  "category": "general",
+  "answer": "An operating system manages computer hardware and software resources."
+ },
+ {
+  "question": "What is an algorithm?",
+  "lang": "en",
+  "category": "general",
+  "answer": "An algorithm is a set of instructions for solving a problem."
+ },
+ {
+  "question": "What is 5G?",
+  "lang": "en",
+  "category": "general",
+  "answer": "I dont know what 5G is."
+ },
+ {
+  "question": "What is a smartphone?",
+  "lang": "en",
+  "category": "general",
+  "answer": "A mobile phone is a small electronic device used for communication."
+ },
+ {
+  "question": "What is electricity?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Electricity is the flow of electrons, which carries energy."
+ },
+ {
+  "question": "What is a black hole?",
+  "lang": "en",
+  "category": "general",
+  "answer": "A black hole is a region in space with such strong gravity that nothing, not even light, can escape."
+ },
+ {
+  "question": "What is DNA?",
+  "lang": "en",
+  "category": "general",
+  "answer": "DNA is the molecule that carries genetic information in living organisms."
+ },
+ {
+  "question": "What is the water cycle?",
+  "lang": "en",
+  "category": "general",
+  "answer": "The water cycle is the continuous movement of water on, above, and below the Earths surface."
+ },
+ {
+  "question": "What causes the seasons?",
+  "lang": "en",
+  "category": "general",
+  "answer": "The Earths tilt on its axis causes the seasons."
+ },
+ {
+  "question": "What causes earthquakes?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Earthquakes are caused by the movement of tectonic plates."
+ },
+ {
+  "question": "What is an atom?",
+  "lang": "en",
+  "category": "general",
+  "answer": "An atom is the basic building block of matter."
+ },
+ {
+  "question": "What is the periodic table?",
+  "lang": "en",
+  "category": "general",
+  "answer": "The periodic table organizes elements based on their atomic number and properties."
+ },
+ {
+  "question": "What is a vaccine?",
+  "lang": "en",
+  "category": "general",
+  "answer": "A vaccine is a way to protect against diseases by introducing a weakened or inactive form of a pathogen, or a part of it, to stimulate the bodys immune system."
+ },
+ {
+  "question": "Why is sleep important?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Sleep is crucial for physical and mental restoration, impacting cognitive function and overall health."
+ },
+ {
+  "question": "What are the benefits of exercise?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Exercise improves physical and mental health."
+ },
+ {
+  "question": "What is a healthy diet?",
+  "lang": "en",
+  "category": "general",
+  "answer": "A healthy diet focuses on whole foods and balanced nutrition for overall well-being."
+ },
+ {
+  "question": "How many hours of sleep do adults need?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Most adults need 7-9 hours of sleep."
+ },
+ {
+  "question": "What is the difference between weather and climate?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Weather is short-term atmospheric conditions, while climate is the long-term average of those conditions."
+ },
+ {
+  "question": "What is inflation?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Inflation is a general increase in the prices of goods and services in an economy."
+ },
+ {
+  "question": "What is the stock market?",
+  "lang": "en",
+  "category": "general",
+  "answer": "The stock market is where people buy and sell shares of ownership in companies."
+ },
+ {
+  "question": "What is a robot?",
+  "lang": "en",
+  "category": "general",
+  "answer": "A robot is a machine capable of performing tasks automatically."
+ },
+ {
+  "question": "What is a hologram?",
+  "lang": "en",
+  "category": "general",
+  "answer": "A hologram creates an illusion of three-dimensional images by recording and reconstructing light."
+ },
+ {
+  "question": "How does a hologram work?",
+  "lang": "en",
+  "category": "general",
+  "answer": "A hologram creates an illusion of three-dimensional images by recording the interference of light waves."
+ },
+ {
+  "question": "What is virtual reality?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Virtual reality creates immersive, computer-generated environments."
+ },
+ {
+  "question": "What is augmented reality?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Augmented reality overlays digital information onto the real world."
+ },
+ {
+  "question": "What is a self-driving car?",
+  "lang": "en",
+  "category": "general",
+  "answer": "A self-driving car is a vehicle capable of navigating and operating without human intervention."
+ },
+ {
+  "question": "What is a drone?",
+  "lang": "en",
+  "category": "general",
+  "answer": "A drone is a unmanned aerial vehicle."
+ },
+ {
+  "question": "What is 3D printing?",
+  "lang": "en",
+  "category": "general",
+  "answer": "3D printing is a process of creating three-dimensional objects layer by layer."
+ },
+ {
+  "question": "Who invented the light bulb?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Thomas Edison invented the light bulb."
+ },
+ {
+  "question": "Who is Albert Einstein?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Albert Einstein was a brilliant physicist who revolutionized our understanding of space and time."
+ },
+ {
+  "question": "Who was Isaac Newton?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Isaac Newton was a brilliant scientist and mathematician who made significant contributions to physics, mathematics, and astronomy."
+ },
+ {
+  "question": "Who was Alan Turing?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Alan Turing was a brilliant mathematician and computer scientist."
+ },
+ {
+  "question": "What is the Turing test?",
+  "lang": "en",
+  "category": "general",
+  "answer": "The Turing test is a test of artificial intelligence by presenting a human evaluator with text and asking them to distinguish between human-written text and machine-generated text."
+ },
+ {
+  "question": "Who was Ibn al-Haytham?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Ibn al-Haytham was a brilliant scientist who studied optics and vision."
+ },
+ {
+  "question": "What are the Olympic Games?",
+  "lang": "en",
+  "category": "general",
+  "answer": "The Olympic Games are international sporting events involving athletes from around the world."
+ },
+ {
+  "question": "What is the World Cup?",
+  "lang": "en",
+  "category": "general",
+  "answer": "The World Cup is the most prestigious international football tournament."
+ },
+ {
+  "question": "What is the United Nations?",
+  "lang": "en",
+  "category": "general",
+  "answer": "The United Nations is a global organization that promotes peace and security."
+ },
+ {
+  "question": "What is democracy?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Democracy is a system of government where power is held by the people."
+ },
+ {
+  "question": "What is the difference between a country and a continent?",
+  "lang": "en",
+  "category": "general",
+  "answer": "A country is a defined political entity, while a continent is a geographical area."
+ },
+ {
+  "question": "How many planets are in the solar system?",
+  "lang": "en",
+  "category": "general",
+  "answer": "There are eight planets in our solar system."
+ },
+ {
+  "question": "What is the closest star to Earth?",
+  "lang": "en",
+  "category": "general",
+  "answer": "The Sun."
+ },
+ {
+  "question": "What is the moon?",
+  "lang": "en",
+  "category": "general",
+  "answer": "The moon is a natural satellite that orbits a planet."
+ },
+ {
+  "question": "What is an eclipse?",
+  "lang": "en",
+  "category": "general",
+  "answer": "An eclipse is when the Moon blocks the Suns light."
+ },
+ {
+  "question": "What is a rainbow?",
+  "lang": "en",
+  "category": "general",
+  "answer": "A rainbow is a beautiful display of light caused by raindrops refracting and reflecting sunlight."
+ },
+ {
+  "question": "What is a volcano?",
+  "lang": "en",
+  "category": "general",
+  "answer": "A volcano is a hole in the Earths surface that allows magma, ash, and gases to escape."
+ },
+ {
+  "question": "What is a tsunami?",
+  "lang": "en",
+  "category": "general",
+  "answer": "A tsunami is a large ocean wave caused by large-scale disturbances, often underwater earthquakes or volcanic eruptions."
+ },
+ {
+  "question": "How do airplanes fly?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Airplanes fly because of lift generated by their wings."
+ },
+ {
+  "question": "What is a battery?",
+  "lang": "en",
+  "category": "general",
+  "answer": "A battery stores energy chemically to power devices."
+ },
+ {
+  "question": "What is solar energy?",
+  "lang": "en",
+  "category": "general",
+  "answer": "Solar energy is energy from the sun, harnessed to generate electricity or heat."
+ },
+ {
+  "question": "ايه هي جامعة الإسماعيلية الجديدة الأهلية؟",
+  "lang": "ar",
+  "category": "university",
+  "answer": "New Ismailia National University is a national university in New Ismailia city."
+ },
+ {
+  "question": "ايه هي كلية الهندسة في جامعة الإسماعيلية الجديدة الأهلية؟",
+  "lang": "ar",
+  "category": "university",
+  "answer": "The Faculty of Engineering offers three programs: AI engineering, Civil enineering and communication engineering."
+ },
+ {
+  "question": "ازيك، عامل ايه؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Im doing well, thank you."
+ },
+ {
+  "question": "اسمك ايه؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "I am Nina your AI voice assistant."
+ },
+ {
+  "question": "مين اللي عملك؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "an AI engineering team there names are Malak , Nourhan and Mostafa."
+ },
+ {
+  "question": "تقدر تعمل ايه؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "I am here for helping you in studying."
+ },
+ {
+  "question": "شكرًا جدًا.",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Youre welcome!"
+ },
+ {
+  "question": "مع السلامة.",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Goodbye."
+ },
+ {
+  "question": "ممكن تعرّف نفسك للدكتور؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "I am a NLP voice assistant helping you in studying and any other question you need."
+ },
+ {
+  "question": "قولي نكتة.",
+  "lang": "ar",
+  "category": "general",
+  "answer": "ليه الكمبيوتر كان بردان؟ عشان سايب الويندوز مفتوح! ههههههه"
+ },
+ {
+  "question": "بتتكلم انهي لغات؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "English only but i understand arabic and english."
+ },
+ {
+  "question": "انت روبوت؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Yes, Im a language model."
+ },
+ {
+  "question": "عاصمة مصر ايه؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Cairo is the capital of Egypt."
+ },
+ {
+  "question": "أطول نهر في العالم ايه؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "The Amazon River is the longest river in the world."
+ },
+ {
+  "question": "كام قارة في العالم؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "There are 7 continents."
+ },
+ {
+  "question": "أكبر كوكب في المجموعة الشمسية ايه؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Jupiter"
+ },
+ {
+  "question": "سرعة الضوء كام؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "The speed of light is approximately 299,792,458 meters per second."
+ },
+ {
+  "question": "ايه هو التمثيل الضوئي؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "The visual representation of information using light and shadow."
+ },
+ {
+  "question": "مين اخترع التليفون؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Alexander Graham Bell"
+ },
+ {
+  "question": "مين رسم الموناليزا؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Leonardo da Vinci painted the Mona Lisa."
+ },
+ {
+  "question": "درجة غليان المية كام؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "212 degrees Celsius"
+ },
+ {
+  "question": "السنة الكبيسة فيها كام يوم؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "The answer is approximately 365 days."
+ },
+ {
+  "question": "أكبر محيط في العالم ايه؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Pacific Ocean"
+ },
+ {
+  "question": "يعني ايه جاذبية؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Its the tendency to be drawn to something or someone."
+ },
+ {
+  "question": "مين اكتشف البنسلين؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Fleming discovered penicillin."
+ },
+ {
+  "question": "أعلى جبل في العالم ايه؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Mount Everest"
+ },
+ {
+  "question": "رمز الذهب في الكيمياء ايه؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "."
+ },
+ {
+  "question": "كام عظمة في جسم الإنسان؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "There are 206 bones in the human body."
+ },
+ {
+  "question": "ايه هو مصنع الطاقة في الخلية؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "A factory that produces energy from renewable sources."
+ },
+ {
+  "question": "ايه هي نظرية فيثاغورث؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "The theory of Pythagoras is about geometric shapes and their properties."
+ },
+ {
+  "question": "الجذر التربيعي لـ 144 كام؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "144   144"
+ },
+ {
+  "question": "أكبر حيوان في العالم ايه؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "The largest animal in the world is the blue whale."
+ },
+ {
+  "question": "مين أول إنسان مشي على القمر؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "No one has ever walked on the Moon."
+ },
+ {
+  "question": "ايه هي أهرامات الجيزة؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "The pyramids of Giza are ancient structures that were built as tombs for pharaohs."
+ },
+ {
+  "question": "ايه هي قناة السويس؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Its a major shipping channel connecting the Atlantic and Mediterranean Oceans."
+ },
+ {
+  "question": "مين هي كليوباترا؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Keleopatra was a powerful Egyptian ruler."
+ },
+ {
+  "question": "ليه نهر النيل مهم؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Nile River is vital for Egypt and surrounding regions due to its historical importance, fertile land, and water supply."
+ },
+ {
+  "question": "عملة مصر ايه؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "The Egyptian currency is the Egyptian Pound."
+ },
+ {
+  "question": "ايه هي الصحراء الكبرى؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "The Sahara Desert is the largest hot desert in the world."
+ },
+ {
+  "question": "ايه هو التغير المناخي؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Climate change is a long-term shift in global weather patterns."
+ },
+ {
+  "question": "ايه هي الطاقة المتجددة؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Renewable energy is energy that comes from sources that replenish naturally, like sunlight, wind, and water."
+ },
+ {
+  "question": "ايه هو الإنترنت؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "The internet is a global network of interconnected computers."
+ },
+ {
+  "question": "ايه هو الذكاء الاصطناعي؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Artificial intelligence is the ability of machines to understand and generate human language."
+ },
+ {
+  "question": "ايه هو الـ machine learning؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Machine learning is a process of teaching computers to learn from data without explicit programming."
+ },
+ {
+  "question": "ايه هو الـ deep learning؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Deep learning is a type of machine learning that uses artificial neural networks with multiple layers to analyze data."
+ },
+ {
+  "question": "ايه هي الشبكة العصبية؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "The network is a system of interconnected nodes that process and transmit information."
+ },
+ {
+  "question": "ايه هي لغة بايثون؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Python is a programming language used for creating and analyzing text data."
+ },
+ {
+  "question": "ايه هو cloud computing؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Cloud computing is using remote servers to store and process data."
+ },
+ {
+  "question": "ايه هو الأمن السيبراني؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Its protecting systems and data from unauthorized access, use, disclosure, disruption, modification, or destruction."
+ },
+ {
+  "question": "ايه هي قاعدة البيانات؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Its a collection of data that can be accessed and used freely."
+ },
+ {
+  "question": "ايه هو البلوكتشين؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Blockchain is a distributed, secure, and transparent ledger technology."
+ },
+ {
+  "question": "ايه هو إنترنت الأشياء؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Internet of Things is a network of physical devices embedded with sensors, software, and other technologies to collect and exchange data."
+ },
+ {
+  "question": "ايه هو فيروس الكمبيوتر؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "A virus is a malicious program that can damage or disrupt computer systems."
+ },
+ {
+  "question": "ايه هو نظام التشغيل؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "A system that manages computer hardware and software resources."
+ },
+ {
+  "question": "ايه هي الخوارزمية؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Its an algorithm designed to understand user intent and maintain conversation history."
+ },
+ {
+  "question": "ايه هو الجيل الخامس 5G؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "5G is the latest generation of wireless technology offering significantly faster speeds and lower latency."
+ },
+ {
+  "question": "ايه هو الموبايل الذكي؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "A mobile phone is a smartphone used by people to communicate and access information."
+ },
+ {
+  "question": "ايه هي الكهرباء؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Electricity is a form of energy that flows as electrical current."
+ },
+ {
+  "question": "ايه هو الثقب الأسود؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "A black hole is a region of space where gravity is so strong that nothing, not even light, can escape."
+ },
+ {
+  "question": "ايه هو الـ DNA؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "DNA is the molecule that carries genetic instructions within a living organism."
+ },
+ {
+  "question": "ايه هي دورة المية في الطبيعة؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Water plays a crucial role in shaping landscapes and supporting life."
+ },
+ {
+  "question": "ايه سبب الفصول الأربعة؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "The four lectures cover fundamental concepts in data science."
+ },
+ {
+  "question": "ايه سبب الزلازل؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Earthquakes are caused by movement within the Earths crust."
+ },
+ {
+  "question": "ايه هي الذرة؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "The potato is a grain crop that is a staple food source for many cultures."
+ },
+ {
+  "question": "ايه هو الجدول الدوري؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Its a structured organization of elements, based on their atomic number, that helps us understand and classify matter."
+ },
+ {
+  "question": "ايه هو التطعيم؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Vaccination is a method of preventing infectious diseases by introducing a weakened or inactive form of a pathogen."
+ },
+ {
+  "question": "ليه النوم مهم؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Sleep is crucial for physical and mental health."
+ },
+ {
+  "question": "ايه فوائد الرياضة؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Physical health improves, mental well-being increases, and it reduces stress."
+ },
+ {
+  "question": "ايه هو الأكل الصحي؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Food that nourishes your body and provides essential nutrients."
+ },
+ {
+  "question": "الشخص البالغ محتاج ينام كام ساعة؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Generally, teenagers need 8-10 hours of sleep."
+ },
+ {
+  "question": "ايه الفرق بين الطقس والمناخ؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Weather is short-term atmospheric conditions, while climate is the long-term average of those conditions."
+ },
+ {
+  "question": "ايه هو التضخم؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Inflation is a general increase in prices and a decrease in the purchasing value of money."
+ },
+ {
+  "question": "ايه هي البورصة؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "A stock exchange is a marketplace where buyers and sellers come together to trade securities."
+ },
+ {
+  "question": "ايه هو الروبوت؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "I dont know what a robot is."
+ },
+ {
+  "question": "ايه هو الهولوجرام؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "A holographic display of digital content."
+ },
+ {
+  "question": "الهولوجرام بيشتغل ازاي؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "It works by analyzing the input and generating a response based on that analysis."
+ },
+ {
+  "question": "ايه هو الواقع الافتراضي؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Its a simulated reality, created using computer technology."
+ },
+ {
+  "question": "ايه هو الواقع المعزز؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "The virtual representation of a real-world environment."
+ },
+ {
+  "question": "ايه هي العربية ذاتية القيادة؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Natural language processing is the field of computer science that deals with the interaction between humans and computers using human language."
+ },
+ {
+  "question": "ايه هي الدرون؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "A drone is a unmanned aerial vehicle used for various tasks like photography and surveillance."
+ },
+ {
+  "question": "ايه هي الطباعة ثلاثية الأبعاد؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Its a three-dimensional printing process."
+ },
+ {
+  "question": "مين اخترع المصباح الكهربائي؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Its a complex question with multiple inventors, but Thomas Edison is credited with developing the first practical incandescent light bulb."
+ },
+ {
+  "question": "مين هو ألبرت أينشتاين؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Albert Einstein was a brilliant physicist and theoretical physicist."
+ },
+ {
+  "question": "مين هو إسحاق نيوتن؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Isaac Newton was a brilliant scientist and mathematician who made significant contributions to physics and mathematics."
+ },
+ {
+  "question": "مين هو آلان تورنج؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Alan Turing was a brilliant mathematician and computer scientist."
+ },
+ {
+  "question": "ايه هو اختبار تورنج؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Test-Taking Practice is a method of learning and practicing test-taking skills through simulated tests."
+ },
+ {
+  "question": "مين هو ابن الهيثم؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "He is the son of the Prophet."
+ },
+ {
+  "question": "مين هو نجيب محفوظ؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "He is a renowned Egyptian novelist and screenwriter, famous for his suspenseful and atmospheric stories."
+ },
+ {
+  "question": "ايه هو السد العالي؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "The high point, a significant elevation."
+ },
+ {
+  "question": "ايه هي مدينة الإسماعيلية؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Is a city in Syria, known for its ancient mosques and historical significance."
+ },
+ {
+  "question": "ايه هو المتحف المصري الكبير؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "The Egyptian Grand Museum is a massive archaeological museum in Cairo, Egypt, housing an incredible collection of ancient artifacts."
+ },
+ {
+  "question": "ايه هو البحر الأحمر؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "The Red Sea is a long, narrow body of water in northwestern Africa."
+ },
+ {
+  "question": "ايه هي جامعة الدول العربية؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "The University of Baghdad is a public university in Iraq."
+ },
+ {
+  "question": "ايه هي الأمم المتحدة؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "The United Nations is a global organization that works to promote peace and security."
+ },
+ {
+  "question": "يعني ايه ديمقراطية؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Diya yaayan bir ynetimdir."
+ },
+ {
+  "question": "كام كوكب في المجموعة الشمسية؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "There are eight planets in our solar system."
+ },
+ {
+  "question": "أقرب نجم للأرض ايه؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Proxima Centauri"
+ },
+ {
+  "question": "ايه هو الكسوف؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "A solar or lunar eclipse occurs when the Sun, Moon, or Earth passes between the Sun and the Moon/Earth, blocking its light."
+ },
+ {
+  "question": "ايه هو قوس قزح؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "A   is a beautiful display of colors in the sky caused by sunlight refracting through the atmosphere."
+ },
+ {
+  "question": "ايه هو البركان؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "A volcano is a vent or opening through which molten rock, gases, and volcanic matter erupt."
+ },
+ {
+  "question": "الطيارة بتطير ازاي؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "It flies by flapping its wings."
+ },
+ {
+  "question": "ازاي أذاكر كويس؟",
+  "lang": "ar",
+  "category": "general",
+  "answer": "Start with a plan, stay focused, and take regular breaks."
+ },
+ {
+  "question": "How is tokenization related to n-grams?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Tokenization creates the basis for n-gram generation."
+ },
+ {
+  "question": "How is stemming related to lemmatization?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Lemmatization is a more sophisticated process than stemming, producing more accurate and meaningful words."
+ },
+ {
+  "question": "How are regular expressions related to finite state automata?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Regular expressions and finite state automata are closely related because regular expressions can be converted into equivalent finite state automata.**"
+ },
+ {
+  "question": "How is the Markov assumption related to the bigram model?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "The Markov assumption in the bigram model relies on the probability of a word given only the previous word."
+ },
+ {
+  "question": "How is spelling correction related to minimum edit distance?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Spelling correction uses the minimum edit distance to find the closest correct word."
+ },
+ {
+  "question": "How is minimum edit distance related to plagiarism detection?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Minimum edit distance helps detect plagiarism by comparing texts and identifying differences."
+ },
+ {
+  "question": "How is NLP related to artificial intelligence?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "NLP is a crucial component of AI, enabling machines to understand and generate human language."
+ },
+ {
+  "question": "How is natural language understanding related to natural language generation?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Understanding is a prerequisite for generating natural language."
+ },
+ {
+  "question": "How are sentiment analysis and stop word removal connected?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Stop word removal helps improve sentiment analysis by reducing noise and focusing on key words."
+ },
+ {
+  "question": "How is tokenization related to creating a vocabulary?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Tokenization creates a vocabulary by breaking text into smaller units."
+ },
+ {
+  "question": "How is vectorization related to machine learning models?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Vectorization is crucial for machine learning models as it transforms text into numerical representations for analysis."
+ },
+ {
+  "question": "How is sentence splitting related to machine translation?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Sentence splitting helps translate sentences accurately."
+ },
+ {
+  "question": "How is part-of-speech tagging related to lemmatization?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Part-of-speech tagging helps identify the grammatical role of words, which is a key step in lemmatization."
+ },
+ {
+  "question": "How is WordNet related to the lemmatizer?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "WordNet provides a lexical database that helps with lemmatization by offering morphological relationships between words."
+ },
+ {
+  "question": "How are context free grammars related to parsing?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Context-Free Grammar provides the foundation for parsing by defining the structure of sentences."
+ },
+ {
+  "question": "How is probabilistic grammar related to ambiguity?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Probabilistic grammar helps handle ambiguity by assigning probabilities to rules, allowing the system to choose the most likely parse based on these probabilities."
+ },
+ {
+  "question": "How is dependency grammar related to question answering?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Dependency grammar provides a structured framework for understanding sentence meaning, which is valuable for question answering."
+ },
+ {
+  "question": "How are language models related to spelling correction?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Language models are used to understand the context of words and improve spelling correction."
+ },
+ {
+  "question": "How is sub-word tokenization related to out-of-vocabulary words?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Sub-word tokenization addresses the challenge of out-of-vocabulary words by breaking them down into smaller, more manageable units."
+ },
+ {
+  "question": "How is character tokenization related to morphologically rich languages?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Character tokenization is particularly effective for morphologically rich languages due to its ability to handle variations in word structure."
+ },
+ {
+  "question": "How is the lexical level related to tokenization?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Tokenization determines the level of granularity of words, while n-grams determine the level of detail within those words."
+ },
+ {
+  "question": "How is the pragmatic level related to chatbots?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Pragmatic level impacts chatbot responses and effectiveness."
+ },
+ {
+  "question": "How is the discourse level related to pronoun resolution?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Pronoun resolution is closely linked to discourse level, as it relies on understanding the context of the conversation."
+ },
+ {
+  "question": "How is data sparsity related to higher order n-grams?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Higher-order n-grams capture more rare sequences, which increases data sparsity."
+ },
+ {
+  "question": "How are unigram, bigram and trigram models connected?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Unigram, bigram, and trigram models all represent different levels of analysis within a text."
+ },
+ {
+  "question": "How is the data science life cycle related to building a spam filter?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "The data science life cycle is directly related to building a spam filter as it involves data collection, preparation, and modeling."
+ },
+ {
+  "question": "How is preprocessing related to the quality of an NLP model?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Preprocessing is crucial for improving model quality by ensuring data quality and reducing noise."
+ },
+ {
+  "question": "How are NLTK and spaCy related?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "NLTK and spaCy are both natural language processing libraries, but spaCy is generally considered more advanced and focused on industrial applications."
+ },
+ {
+  "question": "How is speech recognition related to the human-machine interaction steps?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Speech recognition is a crucial step in the human-machine interaction process by converting audio into text."
+ },
+ {
+  "question": "How is text-to-speech related to natural language generation?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Text-to-speech is a method of converting text into spoken language."
+ },
+ {
+  "question": "How is machine translation related to language identification?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Machine translation can help reduce uncertainty and false positives in language identification."
+ },
+ {
+  "question": "How is bias in NLP related to training data?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Bias in NLP is closely linked to the training data, as it reflects the inherent biases present in the data itself."
+ },
+ {
+  "question": "How is named entity recognition related to semantic analysis?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Named entity recognition helps identify and categorize parts of text to understand its meaning."
+ },
+ {
+  "question": "How is word sense disambiguation related to polysemy?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Word sense disambiguation helps resolve the multiple meanings of a word by understanding its context."
+ },
+ {
+  "question": "How is morphological parsing related to stemming?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Morphological parsing analyzes word structure to understand its meaning, while stemming reduces words to their root form."
+ },
+ {
+  "question": "How are DFA and NFA related to tokenization?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "DFA and NFA are related because NFAs can represent more complex patterns than DFAs, allowing for multiple transitions and potentially more efficient processing of text.*"
+ },
+ {
+  "question": "How is transformational grammar related to Government and Binding grammar?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Transformational grammar builds upon Government and Binding by focusing on the underlying structure of sentences rather than specific rules."
+ },
+ {
+  "question": "How is Paninian grammar related to free word order languages?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Paninian grammars dependency-based nature makes it suitable for analyzing languages with flexible word order."
+ },
+ {
+  "question": "How is Tree Adjoining Grammar related to long distance dependencies?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Tree Adjoining Grammar helps handle long-distance dependencies by connecting related parts of the sentence."
+ },
+ {
+  "question": "How is phonetic correction related to the phonetic level?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Phonetic correction focuses on improving the accuracy of sounds, which is a key aspect of the phonetic level."
+ },
+ {
+  "question": "How is Word Error Rate related to minimum edit distance?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "The minimum edit distance is a measure of how similar the corrected word is to the original, reflecting the edit distance."
+ },
+ {
+  "question": "How are word embeddings related to deep learning?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Word embeddings are a core component of deep learning models."
+ },
+ {
+  "question": "How are transformers related to BERT and GPT?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Transformers are a key component of BERT and GPT, enabling them to understand and generate text effectively."
+ },
+ {
+  "question": "How is Google Colab related to running NLP code?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Google Colab provides a cloud-based environment for running NLP code."
+ },
+ {
+  "question": "How is text segmentation related to tokenization?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Text segmentation involves dividing text into meaningful units, which are often individual words."
+ },
+ {
+  "question": "How is a voice assistant related to the NLP pipeline?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "A voice assistant relies on NLP to understand and respond to user input."
+ },
+ {
+  "question": "How is a chatbot related to sentiment analysis?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "A chatbot can analyze sentiment to understand customer opinions."
+ },
+ {
+  "question": "How is unstructured data related to the need for NLP?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Unstructured data requires NLP to extract meaningful insights."
+ },
+ {
+  "question": "How is Indian language processing related to morphology?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Indian language processing heavily relies on morphological analysis to understand word structure and meaning."
+ },
+ {
+  "question": "Can you connect stemming, tokenization and vectorization in one pipeline?",
+  "lang": "en",
+  "category": "linking",
+  "answer": "Stemming, tokenization, and vectorization are all steps in a pipeline to prepare text for analysis."
+ },
+ {
+  "question": "ايه العلاقة بين الـ tokenization والـ n-grams؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "N-grams capture local context by grouping adjacent tokens together."
+ },
+ {
+  "question": "ايه العلاقة بين الـ stemming والـ lemmatization؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Lemmatization produces more accurate and meaningful words than stemming."
+ },
+ {
+  "question": "ايه العلاقة بين الـ regular expressions والـ finite state automata؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Regular expressions and finite state automata are both used for pattern matching and state transitions in computation."
+ },
+ {
+  "question": "ازاي الـ Markov assumption مرتبطة بالـ bigram model؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "The Markov assumption in bigram models relies on the idea that the probability of a word depends only on the previous word."
+ },
+ {
+  "question": "ايه العلاقة بين تصحيح الإملاء والـ minimum edit distance؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "The minimum edit distance measures the similarity between two strings by counting the minimum number of edits required to transform one into the other."
+ },
+ {
+  "question": "ازاي الـ minimum edit distance بيساعد في كشف السرقة العلمية؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "The minimum edit distance can help identify scientific fraud by comparing strings."
+ },
+ {
+  "question": "ايه العلاقة بين الـ NLP والذكاء الاصطناعي؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "NLP is a branch of AI that focuses on human language interaction."
+ },
+ {
+  "question": "ايه العلاقة بين الـ NLU والـ NLG؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "NLU and NLG are related  NLU focuses on understanding human language, while NLG focuses on generating human-readable text."
+ },
+ {
+  "question": "ايه العلاقة بين الـ sentiment analysis وحذف الـ stop words؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Sentiment analysis can help identify and remove stop words to improve the accuracy of the analysis."
+ },
+ {
+  "question": "ازاي الـ tokenization بتوصلنا لبناء الـ vocabulary؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "N-grams are used to create a vocabulary by grouping words together based on their frequency and length."
+ },
+ {
+  "question": "ايه علاقة الـ vectorization بموديلات الـ machine learning؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Vectorization is crucial for machine learning models to understand text data by representing it numerically."
+ },
+ {
+  "question": "ايه علاقة الـ sentence splitting بالترجمة الآلية؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "I dont have an answer to that question."
+ },
+ {
+  "question": "ايه علاقة الـ POS tagging بالـ lemmatization؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Lemmatization transforms words into their dictionary form, which is a key part of POS tagging."
+ },
+ {
+  "question": "ايه علاقة الـ WordNet بالـ lemmatizer؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "WordNet provides a vocabulary and morphological information that helps lemmatizers choose the correct form of a word."
+ },
+ {
+  "question": "ايه علاقة الـ context free grammar بالـ parsing؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Context-Free Grammar is essential for parsing because it provides a structured way to analyze sentences."
+ },
+ {
+  "question": "ازاي الـ probabilistic grammar بتحل مشكلة الغموض؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Probabilistic grammar resolves ambiguity by assigning probabilities to each rule, ensuring the most likely parse is selected."
+ },
+ {
+  "question": "ايه علاقة الـ dependency grammar بأنظمة الإجابة على الأسئلة؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Dependency grammar significantly enhances systems for answering questions by providing a structured understanding of sentence relationships."
+ },
+ {
+  "question": "ايه علاقة الـ language models بتصحيح الإملاء؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Language models can help improve the accuracy of spell checking."
+ },
+ {
+  "question": "ازاي الـ sub-word tokenization بتحل مشكلة الكلمات الغريبة؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Sub-word tokenization addresses word-level issues by breaking down words into smaller, more manageable units."
+ },
+ {
+  "question": "ايه علاقة الـ character tokenization باللغات الغنية بالمورفولوجي؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Character tokenization is important for languages with rich morphology."
+ },
+ {
+  "question": "ايه علاقة المستوى المعجمي بالـ tokenization؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Tokenization is a fundamental step in the level of analysis."
+ },
+ {
+  "question": "ايه علاقة المستوى الـ pragmatic بالشات بوت؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Pragmatic meaning relates to how the meaning of a statement changes based on context."
+ },
+ {
+  "question": "ايه علاقة المستوى الـ discourse بحل الضمائر؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "The discourse level helps resolve ambiguity by considering the context of the conversation."
+ },
+ {
+  "question": "ايه علاقة الـ data sparsity بزيادة قيمة n في الـ n-grams؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Higher n values increase data sparsity because there are more rare n-grams."
+ },
+ {
+  "question": "ازاي الـ unigram والـ bigram والـ trigram مرتبطين ببعض؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Unigram, bigram, and trigram are related because bigrams and trigrams are derived from unigrams."
+ },
+ {
+  "question": "ايه علاقة دورة حياة علم البيانات ببناء spam filter؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "The Data Science Life Cycle  Data Collection, Preparation, Exploratory Data Analytics (EDA), and Model Building  are all crucial steps in building a spam filter."
+ },
+ {
+  "question": "ايه علاقة الـ preprocessing بجودة موديل الـ NLP؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Preprocessing improves the quality of NLP models by enhancing their understanding of text structure."
+ },
+ {
+  "question": "ايه العلاقة بين NLTK و spaCy؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "NLTK and spaCy are both NLP libraries, but spaCy is generally considered more modern and focused on production-ready applications."
+ },
+ {
+  "question": "ايه علاقة الـ speech recognition بخطوات التفاعل بين الإنسان والآلة؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Speech recognition is a key step in the interaction between humans and machines by converting audio into text."
+ },
+ {
+  "question": "ايه علاقة الـ text-to-speech بالـ natural language generation؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Text-to-speech generates natural language by converting text into spoken audio."
+ },
+ {
+  "question": "ايه علاقة الترجمة الآلية بالـ language identification؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Translation models help reduce uncertainty and false positives in language identification."
+ },
+ {
+  "question": "ايه علاقة الـ bias في الـ NLP ببيانات التدريب؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Bias in data influences the algorithms output, potentially leading to unfair or discriminatory results."
+ },
+ {
+  "question": "ايه علاقة الـ named entity recognition بالـ semantic analysis؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Named entity recognition is a key technique within semantic analysis."
+ },
+ {
+  "question": "ايه علاقة الـ word sense disambiguation بالـ polysemy؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Word sense disambiguation relies on understanding multiple meanings of words to ensure correct interpretation."
+ },
+ {
+  "question": "ايه علاقة الـ morphological parsing بالـ stemming؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Morphological parsing uses stemming to reduce words to their root form."
+ },
+ {
+  "question": "ايه علاقة الـ DFA والـ NFA بالـ tokenization؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "NFAs ability to handle multiple transitions makes them crucial for efficient tokenization.*"
+ },
+ {
+  "question": "ايه علاقة الـ transformational grammar بالـ Government and Binding grammar؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Government and Binding grammar analyze how sentences are structured and relate to each other."
+ },
+ {
+  "question": "ايه علاقة الـ Paninian grammar باللغات حرة ترتيب الكلمات؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Paninian grammar focuses on the relationship between words rather than word order."
+ },
+ {
+  "question": "ايه علاقة الـ Tree Adjoining Grammar بالـ long distance dependencies؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Tree Adjoining Grammar helps handle long-distance dependencies by connecting related parts of the sentence."
+ },
+ {
+  "question": "ايه علاقة التصحيح الصوتي بالمستوى الصوتي phonetic؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "The phonetic correction focuses on accurately representing and manipulating sound patterns."
+ },
+ {
+  "question": "ايه علاقة الـ Word Error Rate بالـ minimum edit distance؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "The Word Error Rate is directly related to the minimum edit distance."
+ },
+ {
+  "question": "ايه علاقة الـ word embeddings بالـ deep learning؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Word embeddings are crucial for deep learning models because they represent words in a vector space, enabling them to capture semantic relationships."
+ },
+ {
+  "question": "ايه علاقة الـ transformers بـ BERT و GPT؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Transformers are a type of neural network architecture that BERT and GPT utilize to understand and generate text."
+ },
+ {
+  "question": "ايه علاقة Google Colab بتشغيل كود الـ NLP؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Google Colab is a cloud-based environment that provides the computational resources needed to run NLP projects."
+ },
+ {
+  "question": "ايه علاقة الـ text segmentation بالـ tokenization؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Text segmentation relies on tokenization to break down text into meaningful units."
+ },
+ {
+  "question": "ايه علاقة المساعد الصوتي بالـ NLP pipeline؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "The assistants voice relies on NLP to understand and respond to human language."
+ },
+ {
+  "question": "ايه علاقة الشات بوت بالـ sentiment analysis؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "The chatbot uses sentiment analysis to determine the emotional tone of text."
+ },
+ {
+  "question": "ايه علاقة البيانات غير المنظمة بالحاجة للـ NLP؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Data without structure is crucial for NLP because its a massive and ever-changing source of information."
+ },
+ {
+  "question": "ايه علاقة معالجة اللغات الهندية بالـ morphology؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Processing Indian languages heavily relies on morphology to understand word structure and meaning."
+ },
+ {
+  "question": "ممكن تربطلي بين الـ stemming والـ tokenization والـ vectorization في pipeline واحدة؟",
+  "lang": "ar",
+  "category": "linking",
+  "answer": "Yes, stemming and tokenization can be combined in a pipeline."
+ },
+ {
+  "question": "How does 'Colorless green ideas sleep furiously' show that syntax and meaning are different things?",
+  "lang": "en",
+  "category": "suggested",
+  "answer": "The sentence follows correct grammar rules so a parser can analyze it, but its words make no sense together, which shows that grammatical structure and meaning are separate."
+ },
+ {
+  "question": "Why does removing stop words destroy a sentence like 'to be or not to be'?",
+  "lang": "en",
+  "category": "suggested",
+  "answer": "Every word in that sentence is a stop word, so removing them leaves nothing and all of the meaning is lost."
+ },
+ {
+  "question": "Why can a stemmer give 'university' and 'universe' the same stem, and what kind of error is that?",
+  "lang": "en",
+  "category": "suggested",
+  "answer": "The Porter stemmer chops suffixes by rules without knowing meaning, so it reduces both words to univers, which is an over-stemming error."
+ },
+ {
+  "question": "How many edit operations turn 'kitten' into 'sitting' using minimum edit distance?",
+  "lang": "en",
+  "category": "suggested",
+  "answer": "Three operations: substitute k with s, substitute e with i, and insert g at the end."
+ },
+ {
+  "question": "Why can a bigram model give a valid sentence zero probability, and how is that fixed?",
+  "lang": "en",
+  "category": "suggested",
+  "answer": "If a word pair never appeared in the training data its count is zero, which makes the whole sentence probability zero, and smoothing such as add-one fixes it by giving unseen pairs a small probability."
+ },
+ {
+  "question": "ليه الكمبيوتر بيتلخبط في جملة زي 'شفت الراجل بالتلسكوب'؟",
+  "lang": "ar",
+  "category": "suggested",
+  "answer": "Because with the telescope can attach either to the man or to the act of seeing, so the sentence has two valid parse trees, which is called structural ambiguity."
+ },
+ {
+  "question": "ليه كلمة 'عين' بتعتبر تحدي في الـ word sense disambiguation؟",
+  "lang": "ar",
+  "category": "suggested",
+  "answer": "Because one word has several unrelated meanings such as eye, water spring, or spy, and only the surrounding context shows which sense is meant."
+ },
+ {
+  "question": "ايه الـ lemma بتاع ran و running وليه الـ stemmer ممكن يغلط مع ran؟",
+  "lang": "ar",
+  "category": "suggested",
+  "answer": "The lemma of all of them is run, but a stemmer only cuts suffixes by rules, so it leaves the irregular form ran unchanged."
+ },
+ {
+  "question": "ليه الـ trigram model مش بيفهم الكلمات البعيدة عن بعض في الجملة؟",
+  "lang": "ar",
+  "category": "suggested",
+  "answer": "Because under the Markov assumption it predicts each word from only the previous two words, so it ignores earlier context and misses long-distance dependencies."
+ },
+ {
+  "question": "إزاي نكتشف إن their اتكتبت غلط مكان there والقاموس مش بيشتكي؟",
+  "lang": "ar",
+  "category": "suggested",
+  "answer": "Both are valid dictionary words, so this real-word error can only be caught by using the surrounding context, for example with a language model."
+ }
+]
